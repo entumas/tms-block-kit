@@ -1,0 +1,154 @@
+// --------------------------------------------------
+//	Site: Native extensions: Responsive spacing
+// --------------------------------------------------
+
+
+@at-root #{tms-resolve-selector( $file-context, $selector--editor--content )} {
+	@each $preset in $wp-preset--spacing--all {
+		$slug: unquote( $preset );
+		--tbkkt--preset--spacing--#{$slug}--mobile: var(--wp--preset--spacing--#{$slug});
+		--tbkkt--preset--spacing--#{$slug}--tablet: var(--wp--preset--spacing--#{$slug});
+	}
+}
+
+
+body {
+
+
+	// Tablet only ========================================
+
+	@media #{$mq-tablet-and-down} {
+		.tbkkt-has-custom-margin-top-tablet[style*="--tbkkt--margin-top--tablet:"] {
+			margin-top: var(--tbkkt--margin-top--tablet, inherit) !important;
+		}
+		.tbkkt-has-custom-margin-right-tablet[style*="--tbkkt--margin-right--tablet:"] {
+			margin-right: var(--tbkkt--margin-right--tablet, inherit) !important;
+		}
+		.tbkkt-has-custom-margin-bottom-tablet[style*="--tbkkt--margin-bottom--tablet:"] {
+			margin-bottom: var(--tbkkt--margin-bottom--tablet, inherit) !important;
+		}
+		.tbkkt-has-custom-margin-left-tablet[style*="--tbkkt--margin-left--tablet:"] {
+			margin-left: var(--tbkkt--margin-left--tablet, inherit) !important;
+		}
+		.tbkkt-has-0-margin-top-tablet { margin-top: 0 !important; }
+		.tbkkt-has-0-margin-bottom-tablet { margin-bottom: 0 !important; }
+		.tbkkt-has-0-margin-left-tablet { margin-left: 0 !important; }
+		.tbkkt-has-0-margin-right-tablet { margin-right: 0 !important; }
+		@each $preset in $wp-preset--spacing--all {
+			$slug: unquote( $preset );
+			.tbkkt-has-#{$slug}-margin-top-tablet[style*="--tbkkt--preset--spacing--#{$slug}--tablet:"] {
+				margin-top: var(--tbkkt--preset--spacing--#{$slug}--tablet) !important;
+			}
+			.tbkkt-has-#{$slug}-margin-bottom-tablet[style*="--tbkkt--preset--spacing--#{$slug}--tablet:"] {
+				margin-bottom: var(--tbkkt--preset--spacing--#{$slug}--tablet) !important;
+			}
+			.tbkkt-has-#{$slug}-margin-left-tablet[style*="--tbkkt--preset--spacing--#{$slug}--tablet:"] {
+				margin-left: var(--tbkkt--preset--spacing--#{$slug}--tablet) !important;
+			}
+			.tbkkt-has-#{$slug}-margin-right-tablet[style*="--tbkkt--preset--spacing--#{$slug}--tablet:"] {
+				margin-right: var(--tbkkt--preset--spacing--#{$slug}--tablet) !important;
+			}
+		}
+
+		.tbkkt-has-custom-padding-top-tablet[style*="--tbkkt--padding-top--tablet:"] {
+			padding-top: var(--tbkkt--padding-top--tablet, inherit) !important;
+		}
+		.tbkkt-has-custom-padding-right-tablet[style*="--tbkkt--padding-right--tablet:"] {
+			padding-right: var(--tbkkt--padding-right--tablet, inherit) !important;
+		}
+		.tbkkt-has-custom-padding-bottom-tablet[style*="--tbkkt--padding-bottom--tablet:"] {
+			padding-bottom: var(--tbkkt--padding-bottom--tablet, inherit) !important;
+		}
+		.tbkkt-has-custom-padding-left-tablet[style*="--tbkkt--padding-left--tablet:"] {
+			padding-left: var(--tbkkt--padding-left--tablet, inherit) !important;
+		}
+		.tbkkt-has-0-padding-top-tablet { padding-top: 0 !important; }
+		.tbkkt-has-0-padding-bottom-tablet { padding-bottom: 0 !important; }
+		.tbkkt-has-0-padding-left-tablet { padding-left: 0 !important; }
+		.tbkkt-has-0-padding-right-tablet { padding-right: 0 !important; }
+		@each $preset in $wp-preset--spacing--all {
+			$slug: unquote( $preset );
+			.tbkkt-has-#{$slug}-padding-top-tablet[style*="--tbkkt--preset--spacing--#{$slug}--tablet:"] {
+				padding-top: var(--tbkkt--preset--spacing--#{$slug}--tablet) !important;
+			}
+			.tbkkt-has-#{$slug}-padding-bottom-tablet[style*="--tbkkt--preset--spacing--#{$slug}--tablet:"] {
+				padding-bottom: var(--tbkkt--preset--spacing--#{$slug}--tablet) !important;
+			}
+			.tbkkt-has-#{$slug}-padding-left-tablet[style*="--tbkkt--preset--spacing--#{$slug}--tablet:"] {
+				padding-left: var(--tbkkt--preset--spacing--#{$slug}--tablet) !important;
+			}
+			.tbkkt-has-#{$slug}-padding-right-tablet[style*="--tbkkt--preset--spacing--#{$slug}--tablet:"] {
+				padding-right: var(--tbkkt--preset--spacing--#{$slug}--tablet) !important;
+			}
+		}
+	}
+
+
+	// Mobile only ========================================
+
+	@media #{$mq-mobile-only} {
+		.tbkkt-has-custom-margin-top-mobile[style*="--tbkkt--margin-top--mobile:"] {
+			margin-top: var(--tbkkt--margin-top--mobile, inherit) !important;
+		}
+		.tbkkt-has-custom-margin-right-mobile[style*="--tbkkt--margin-right--mobile:"] {
+			margin-right: var(--tbkkt--margin-right--mobile, inherit) !important;
+		}
+		.tbkkt-has-custom-margin-bottom-mobile[style*="--tbkkt--margin-bottom--mobile:"] {
+			margin-bottom: var(--tbkkt--margin-bottom--mobile, inherit) !important;
+		}
+		.tbkkt-has-custom-margin-left-mobile[style*="--tbkkt--margin-left--mobile:"] {
+			margin-left: var(--tbkkt--margin-left--mobile, inherit) !important;
+		}
+		.tbkkt-has-0-margin-top-mobile { margin-top: 0 !important; }
+		.tbkkt-has-0-margin-bottom-mobile { margin-bottom: 0 !important; }
+		.tbkkt-has-0-margin-left-mobile { margin-left: 0 !important; }
+		.tbkkt-has-0-margin-right-mobile { margin-right: 0 !important; }
+		@each $preset in $wp-preset--spacing--all {
+			$slug: unquote( $preset );
+			.tbkkt-has-#{$slug}-margin-top-mobile[style*="--tbkkt--preset--spacing--#{$slug}--mobile:"] {
+				margin-top: var(--tbkkt--preset--spacing--#{$slug}--mobile) !important;
+			}
+			.tbkkt-has-#{$slug}-margin-bottom-mobile[style*="--tbkkt--preset--spacing--#{$slug}--mobile:"] {
+				margin-bottom: var(--tbkkt--preset--spacing--#{$slug}--mobile) !important;
+			}
+			.tbkkt-has-#{$slug}-margin-left-mobile[style*="--tbkkt--preset--spacing--#{$slug}--mobile:"] {
+				margin-left: var(--tbkkt--preset--spacing--#{$slug}--mobile) !important;
+			}
+			.tbkkt-has-#{$slug}-margin-right-mobile[style*="--tbkkt--preset--spacing--#{$slug}--mobile:"] {
+				margin-right: var(--tbkkt--preset--spacing--#{$slug}--mobile) !important;
+			}
+		}
+
+		.tbkkt-has-custom-padding-top-mobile[style*="--tbkkt--padding-top--mobile:"] {
+			padding-top: var(--tbkkt--padding-top--mobile, inherit) !important;
+		}
+		.tbkkt-has-custom-padding-right-mobile[style*="--tbkkt--padding-right--mobile:"] {
+			padding-right: var(--tbkkt--padding-right--mobile, inherit) !important;
+		}
+		.tbkkt-has-custom-padding-bottom-mobile[style*="--tbkkt--padding-bottom--mobile:"] {
+			padding-bottom: var(--tbkkt--padding-bottom--mobile, inherit) !important;
+		}
+		.tbkkt-has-custom-padding-left-mobile[style*="--tbkkt--padding-left--mobile:"] {
+			padding-left: var(--tbkkt--padding-left--mobile, inherit) !important;
+		}
+		.tbkkt-has-0-padding-top-mobile { padding-top: 0 !important; }
+		.tbkkt-has-0-padding-bottom-mobile { padding-bottom: 0 !important; }
+		.tbkkt-has-0-padding-left-mobile { padding-left: 0 !important; }
+		.tbkkt-has-0-padding-right-mobile { padding-right: 0 !important; }
+		@each $preset in $wp-preset--spacing--all {
+			$slug: unquote( $preset );
+			.tbkkt-has-#{$slug}-padding-top-mobile[style*="--tbkkt--preset--spacing--#{$slug}--mobile:"] {
+				padding-top: var(--tbkkt--preset--spacing--#{$slug}--mobile) !important;
+			}
+			.tbkkt-has-#{$slug}-padding-bottom-mobile[style*="--tbkkt--preset--spacing--#{$slug}--mobile:"] {
+				padding-bottom: var(--tbkkt--preset--spacing--#{$slug}--mobile) !important;
+			}
+			.tbkkt-has-#{$slug}-padding-left-mobile[style*="--tbkkt--preset--spacing--#{$slug}--mobile:"] {
+				padding-left: var(--tbkkt--preset--spacing--#{$slug}--mobile) !important;
+			}
+			.tbkkt-has-#{$slug}-padding-right-mobile[style*="--tbkkt--preset--spacing--#{$slug}--mobile:"] {
+				padding-right: var(--tbkkt--preset--spacing--#{$slug}--mobile) !important;
+			}
+		}
+	}
+}

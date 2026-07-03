@@ -1,0 +1,34 @@
+// --------------------------------------------------
+//	Editor-position.css
+// --------------------------------------------------
+
+$file-context: 'admin';
+
+
+// Style ========================================
+
+@import "tools/functions";
+@import "settings/colors";
+@import "settings/constants";
+@import "settings/variables";
+@import "settings/media-queries";
+// @import "settings/bg-icons";
+@import "tools/mixins";
+
+
+// Features  ========================================
+
+@import 'site/features/position';
+
+
+// Editor ========================================
+
+@at-root #{$selector--editor--components} {
+
+	// Controls
+	@import 'admin/controls/range-number-unit';
+	@import 'admin/controls/reset-control-link';
+
+	// Panels
+	@import 'admin/panels/position';
+}

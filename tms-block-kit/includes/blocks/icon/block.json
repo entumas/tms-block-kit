@@ -1,0 +1,110 @@
+{
+	"apiVersion": 3,
+	"name": "tbkkt/icon",
+	"title": "Advanced icon",
+	"description": "Vector or image icon with optional link, sizing, rotation, and hover colors.",
+	"category": "tms-blocks",
+	"icon": "star-filled",
+	"keywords": [ "icon", "svg", "image", "vector" ],
+	"version": "1.0.0",
+	"textdomain": "tms-block-kit",
+	"attributes": {
+		"iconSlug": {
+			"type": "string",
+			"default": "star-filled"
+		},
+		"iconSourceType": {
+			"type": "string",
+			"default": "icon"
+		},
+		"imageId": {
+			"type": "number",
+			"default": 0
+		},
+		"isDecorative": {
+			"type": "boolean",
+			"default": true
+		},
+		"iconLabel": {
+			"type": "string",
+			"default": ""
+		},
+		"size": {
+			"type": "string",
+			"default": "48px"
+		},
+		"sizeTablet": {
+			"type": "string",
+			"default": ""
+		},
+		"sizeMobile": {
+			"type": "string",
+			"default": ""
+		},
+		"rotationDeg": {
+			"type": "number",
+			"default": 0
+		},
+		"linkUrl": {
+			"type": "string",
+			"default": ""
+		},
+		"linkNewTab": {
+			"type": "boolean",
+			"default": false
+		},
+		"linkRel": {
+			"type": "string",
+			"default": ""
+		},
+		"hoverColor": {
+			"type": "string",
+			"default": ""
+		},
+		"hoverBackground": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"customClassName": true,
+		"align": true,
+		"color": {
+			"text": true,
+			"background": true,
+			"gradients": true,
+			"__experimentalDefaultControls": {
+				"background": true,
+				"text": true
+			}
+		},
+		"spacing": {
+			"margin": true,
+			"padding": true,
+			"__experimentalDefaultControls": {
+				"margin": false,
+				"padding": false
+			}
+		},
+		"__experimentalBorder": {
+			"color": true,
+			"radius": true,
+			"style": true,
+			"width": true
+		},
+		"shadow": true
+	},
+	"example": {
+		"attributes": {
+			"iconSlug": "star-filled",
+			"isDecorative": true,
+			"size": "32px"
+		}
+	},
+	"editorScript": "tbkkt-icon-editor",
+	"editorStyle": "tbkkt-icon-editor",
+	"style": "tbkkt-icon-style",
+	"render": "file:./render.php"
+}

@@ -1,0 +1,175 @@
+// --------------------------------------------------
+//	Site: Components: Panels: Layout
+// --------------------------------------------------
+
+
+.tbkkt-layout {
+	box-sizing: border-box;
+	gap: var(--wp--style--block-gap, 0);
+
+
+	&.tbkkt-flex-direction {
+		&-row { flex-direction: row !important; }
+		&-column { flex-direction: column !important; }
+		&-row-reverse { flex-direction: row-reverse !important; }
+		&-column-reverse { flex-direction: column-reverse !important; }
+	}
+
+
+	&.tbkkt-flex-wrap {
+		&-nowrap { flex-wrap: nowrap !important; }
+		&-wrap { flex-wrap: wrap !important; }
+		&-wrap-reverse { flex-wrap: wrap-reverse !important; }
+	}
+
+
+	&.tbkkt-justify-content {
+		&-flex-start { justify-content: flex-start !important; }
+		&-flex-end { justify-content: flex-end !important; }
+		&-center { justify-content: center !important; }
+		&-space-between { justify-content: space-between !important; }
+		&-space-around { justify-content: space-around !important; }
+		&-space-evenly { justify-content: space-evenly !important; }
+	}
+
+
+	&.tbkkt-align-items {
+		&-flex-start { align-items: flex-start !important; }
+		&-flex-end { align-items: flex-end !important; }
+		&-center { align-items: center !important; }
+		&-stretch { align-items: stretch !important; }
+		&-baseline { align-items: baseline !important; }
+	}
+
+
+	&.tbkkt-layout-children-equal {
+		align-items: stretch;
+
+		& > * {
+			flex: 1 1 0;
+			min-width: 0;
+		}
+	}
+
+
+	// Tablet only ========================================
+
+	@media #{$mq-tablet-and-down} {
+
+		&.tbkkt-flex-direction {
+			&-row-tablet { flex-direction: row !important; }
+			&-column-tablet { flex-direction: column !important; }
+			&-row-reverse-tablet { flex-direction: row-reverse !important; }
+			&-column-reverse-tablet { flex-direction: column-reverse !important; }
+		}
+
+
+		&.tbkkt-flex-wrap {
+			&-nowrap-tablet { flex-wrap: nowrap !important; }
+			&-wrap-tablet { flex-wrap: wrap !important; }
+			&-wrap-reverse-tablet { flex-wrap: wrap-reverse !important; }
+		}
+
+
+		&.tbkkt-justify-content {
+			&-flex-start-tablet { justify-content: flex-start !important; }
+			&-flex-end-tablet { justify-content: flex-end !important; }
+			&-center-tablet { justify-content: center !important; }
+			&-space-between-tablet { justify-content: space-between !important; }
+			&-space-around-tablet { justify-content: space-around !important; }
+			&-space-evenly-tablet { justify-content: space-evenly !important; }
+		}
+
+
+		&.tbkkt-align-items {
+			&-flex-start-tablet { align-items: flex-start !important; }
+			&-flex-end-tablet { align-items: flex-end !important; }
+			&-center-tablet { align-items: center !important; }
+			&-stretch-tablet { align-items: stretch !important; }
+			&-baseline-tablet { align-items: baseline !important; }
+		}
+
+
+		&.tbkkt-layout-children {
+
+			&-equal-tablet {
+				align-items: stretch !important;
+
+				& > * {
+					flex: 1 1 0 !important;
+					min-width: 0;
+				}
+			}
+
+			&-auto-tablet {
+				align-items: initial !important;
+
+				& > * {
+					flex: 0 1 auto !important;
+					min-width: 0;
+				}
+			}
+		}
+	}
+
+
+	// Mobile only ========================================
+
+	@media #{$mq-mobile-only} {
+
+		&.tbkkt-flex-direction {
+			&-row-mobile { flex-direction: row !important; }
+			&-column-mobile { flex-direction: column !important; }
+			&-row-reverse-mobile { flex-direction: row-reverse !important; }
+			&-column-reverse-mobile { flex-direction: column-reverse !important; }
+		}
+
+
+		&.tbkkt-flex-wrap {
+			&-nowrap-mobile { flex-wrap: nowrap !important; }
+			&-wrap-mobile { flex-wrap: wrap !important; }
+			&-wrap-reverse-mobile { flex-wrap: wrap-reverse !important; }
+		}
+
+
+		&.tbkkt-justify-content {
+			&-flex-start-mobile { justify-content: flex-start !important; }
+			&-flex-end-mobile { justify-content: flex-end !important; }
+			&-center-mobile { justify-content: center !important; }
+			&-space-between-mobile { justify-content: space-between !important; }
+			&-space-around-mobile { justify-content: space-around !important; }
+			&-space-evenly-mobile { justify-content: space-evenly !important; }
+		}
+
+
+		&.tbkkt-align-items {
+			&-flex-start-mobile { align-items: flex-start !important; }
+			&-flex-end-mobile { align-items: flex-end !important; }
+			&-center-mobile { align-items: center !important; }
+			&-stretch-mobile { align-items: stretch !important; }
+			&-baseline-mobile { align-items: baseline !important; }
+		}
+
+
+		&.tbkkt-layout-children {
+
+			&-equal-mobile {
+				align-items: stretch !important;
+
+				& > * {
+					flex: 1 1 0 !important;
+					min-width: 0;
+				}
+			}
+
+			&-auto-mobile {
+				align-items: initial !important;
+
+				& > * {
+					flex: 0 1 auto !important;
+					min-width: 0;
+				}
+			}
+		}
+	}
+}

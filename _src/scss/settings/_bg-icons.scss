@@ -1,0 +1,33 @@
+// --------------------------------------------------
+//	Settings: Background icons
+// --------------------------------------------------
+
+
+// Devices ========================================
+
+$icon--device-desktop--color-foreground : url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M20.5 16h-.7V8c0-1.1-.9-2-2-2H6.2c-1.1 0-2 .9-2 2v8h-.7c-.8 0-1.5.7-1.5 1.5h20c0-.8-.7-1.5-1.5-1.5zM5.7 8c0-.3.2-.5.5-.5h11.6c.3 0 .5.2.5.5v7.6H5.7V8z" fill="#{tms-encodecolor(tms-color-hex('foreground'))}" /></svg>');
+
+$icon--device-desktop--color-accent : url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M20.5 16h-.7V8c0-1.1-.9-2-2-2H6.2c-1.1 0-2 .9-2 2v8h-.7c-.8 0-1.5.7-1.5 1.5h20c0-.8-.7-1.5-1.5-1.5zM5.7 8c0-.3.2-.5.5-.5h11.6c.3 0 .5.2.5.5v7.6H5.7V8z" fill="#{tms-encodecolor(tms-color-hex('accent'))}"/></svg>');
+
+$icon--device-tablet--color-foreground : url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M17 4H7c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm.5 14c0 .3-.2.5-.5.5H7c-.3 0-.5-.2-.5-.5V6c0-.3.2-.5.5-.5h10c.3 0 .5.2.5.5v12zm-7.5-.5h4V16h-4v1.5z" fill="#{tms-encodecolor(tms-color-hex('foreground'))}" /></svg>');
+
+$icon--device-tablet--color-accent : url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M17 4H7c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm.5 14c0 .3-.2.5-.5.5H7c-.3 0-.5-.2-.5-.5V6c0-.3.2-.5.5-.5h10c.3 0 .5.2.5.5v12zm-7.5-.5h4V16h-4v1.5z" fill="#{tms-encodecolor(tms-color-hex('accent'))}"/></svg>');
+
+$icon--device-mobile--color-foreground : url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M15 4H9c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h6c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm.5 14c0 .3-.2.5-.5.5H9c-.3 0-.5-.2-.5-.5V6c0-.3.2-.5.5-.5h6c.3 0 .5.2.5.5v12zm-4.5-.5h2V16h-2v1.5z" fill="#{tms-encodecolor(tms-color-hex('foreground'))}" /></svg>');
+
+$icon--device-mobile--color-accent : url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M15 4H9c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h6c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm.5 14c0 .3-.2.5-.5.5H9c-.3 0-.5-.2-.5-.5V6c0-.3.2-.5.5-.5h6c.3 0 .5.2.5.5v12zm-4.5-.5h2V16h-2v1.5z" fill="#{tms-encodecolor(tms-color-hex('accent'))}"/></svg>');
+
+
+// Spacing ========================================
+
+$icon--spacing-vertical--color-foreground : url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" class="spacing-sizes-control__icon" aria-hidden="true" focusable="false"><path d="m7.5 6h9v-1.5h-9zm0 13.5h9v-1.5h-9zm-3-3h1.5v-9h-1.5zm13.5-9v9h1.5v-9z" style="opacity: 0.25;"></path><path d="m7.5 6h9v-1.5h-9z"></path><path d="m7.5 19.5h9v-1.5h-9z" fill="#{tms-encodecolor(tms-color-hex('foreground'))}"></path></svg>');
+
+$icon--spacing-horizontal--color-foreground : url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" class="spacing-sizes-control__icon" aria-hidden="true" focusable="false"><path d="m7.5 6h9v-1.5h-9zm0 13.5h9v-1.5h-9zm-3-3h1.5v-9h-1.5zm13.5-9v9h1.5v-9z" style="opacity: 0.25;"></path><path d="m4.5 7.5v9h1.5v-9z"></path><path d="m18 7.5v9h1.5v-9z" fill="#{tms-encodecolor(tms-color-hex('foreground'))}"></path></svg>');
+
+$icon--spacing-top--color-foreground : url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="m7.5 6h9v-1.5h-9zm0 13.5h9v-1.5h-9zm-3-3h1.5v-9h-1.5zm13.5-9v9h1.5v-9z" style="opacity: 0.25;" fill="#{tms-encodecolor(tms-color-hex('foreground'))}"></path><path d="m16.5 6h-9v-1.5h9z" fill="#{tms-encodecolor(tms-color-hex('foreground'))}"></path></svg>');
+
+$icon--spacing-bottom--color-foreground : url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="m7.5 6h9v-1.5h-9zm0 13.5h9v-1.5h-9zm-3-3h1.5v-9h-1.5zm13.5-9v9h1.5v-9z" style="opacity: 0.25;" fill="#{tms-encodecolor(tms-color-hex('foreground'))}"></path><path d="m16.5 19.5h-9v-1.5h9z" fill="#{tms-encodecolor(tms-color-hex('foreground'))}"></path></svg>');
+
+$icon--spacing-left--color-foreground : url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="m7.5 6h9v-1.5h-9zm0 13.5h9v-1.5h-9zm-3-3h1.5v-9h-1.5zm13.5-9v9h1.5v-9z" style="opacity: 0.25;" fill="#{tms-encodecolor(tms-color-hex('foreground'))}"></path><path d="m4.5 16.5v-9h1.5v9z" fill="#{tms-encodecolor(tms-color-hex('foreground'))}"></path></svg>');
+
+$icon--spacing-right--color-foreground : url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="m7.5 6h9v-1.5h-9zm0 13.5h9v-1.5h-9zm-3-3h1.5v-9h-1.5zm13.5-9v9h1.5v-9z" style="opacity: 0.25;" fill="#{tms-encodecolor(tms-color-hex('foreground'))}"></path><path d="m18 16.5v-9h1.5v9z" fill="#{tms-encodecolor(tms-color-hex('foreground'))}"></path></svg>');

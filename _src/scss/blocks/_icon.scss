@@ -1,0 +1,44 @@
+// --------------------------------------------------
+//	Blocks: Icon
+// --------------------------------------------------
+
+
+.wp-block-tbkkt-icon,
+.tbkkt-icon {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	overflow: hidden;
+	width: fit-content;
+	line-height: 0;
+}
+
+
+.tbkkt-icon-link {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	text-decoration: none;
+	line-height: 0;
+	color: inherit;
+
+	&:hover,
+	&:focus {
+		color: inherit;
+	}
+}
+
+
+.tbkkt-icon-graphic {
+	flex-shrink: 0;
+	display: block;
+	width: 1em;
+	height: 1em;
+	max-width: 100%;
+	aspect-ratio: 1 / 1;
+}
+
+
+.tbkkt-icon-img {
+	object-fit: contain;
+}

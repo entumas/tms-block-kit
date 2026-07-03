@@ -1,0 +1,33 @@
+// --------------------------------------------------
+//	Editor-responsive-font-size.css
+// --------------------------------------------------
+
+$file-context: 'admin';
+
+
+// Style ========================================
+
+@import "tools/functions";
+@import "settings/colors";
+@import "settings/constants";
+@import "settings/variables";
+@import "settings/media-queries";
+@import "settings/bg-icons";
+@import "tools/mixins";
+
+
+// Native extensions ========================================
+
+@import 'site/native-extensions/responsive-font-size';
+
+
+// Editor ========================================
+
+@at-root #{$selector--editor--components} {
+
+	// UI
+	@import 'admin/ui/inspector-icon-markers';
+
+	// Panels
+	@import 'admin/panels/responsive-font-size';
+}

@@ -1,0 +1,1357 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: TMS Block Kit\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-05-01 20:08+0000\n"
+"PO-Revision-Date: 2026-06-06 16:32+0000\n"
+"Last-Translator: \n"
+"Language-Team: German\n"
+"Language: de_DE\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Domain: tms-block-kit\n"
+"X-Loco-Version: 2.8.5; wp-7.0; php-8.3.31"
+
+#. 1: plugin name, 2: required WP version, 3: current WP version, 4: required PHP version, 5: current PHP version
+#: includes/utilities.php:70
+#, php-format
+msgid ""
+"%1$s requires WordPress %2$s or higher (you are running %3$s) and PHP %4$s "
+"or higher (this server reports %5$s). Please update WordPress or PHP, or "
+"contact your host."
+msgstr ""
+"%1$s erfordert WordPress %2$s oder höher (du verwendest %3$s) und PHP %4$s "
+"oder höher (dieser Server meldet %5$s). Bitte aktualisiere WordPress oder "
+"PHP oder wende dich an deinen Hoster."
+
+#: includes/admin-components-i18n.php:11
+msgid "Absolute"
+msgstr "Absolut"
+
+#: includes/admin-components-i18n.php:244
+msgid "Accepted values: nofollow, sponsored, ugc, noopener, noreferrer."
+msgstr "Akzeptierte Werte: nofollow, sponsored, ugc, noopener, noreferrer."
+
+#: includes/admin-components-i18n.php:12
+msgid "Accessibility"
+msgstr "Barrierefreiheit"
+
+#: includes/admin-components-i18n.php:185
+msgid "Accessible label"
+msgstr "Barrierefreie Beschriftung"
+
+#: includes/admin-components-i18n.php:188
+msgid "Accessible name"
+msgstr "Barrierefreier Name"
+
+#: includes/settings/navigation.php:164
+msgid "Active"
+msgstr "Aktiv"
+
+#: includes/admin-components-i18n.php:292
+msgid ""
+"Add these classes to any element outside this overlay to open or close it."
+msgstr ""
+"Füge diese Klassen einem beliebigen Element außerhalb dieses Overlays hinzu, "
+"um es zu öffnen oder zu schließen."
+
+#: includes/settings/blocks.php:28
+msgid "Advanced icon"
+msgstr "Erweitertes Symbol"
+
+#: includes/admin-components-i18n.php:13
+msgid "Align"
+msgstr "Ausrichten"
+
+#: includes/admin-components-i18n.php:14
+msgid "Align items"
+msgstr "Elemente ausrichten"
+
+#: includes/admin-components-i18n.php:15 includes/settings/navigation.php:155
+msgid "All"
+msgstr "Alle"
+
+#: includes/admin-components-i18n.php:16
+msgid "Animation"
+msgstr "Animation"
+
+#: includes/admin-components-i18n.php:17
+msgid "Appearance"
+msgstr "Erscheinungsbild"
+
+#: includes/admin-components-i18n.php:18
+msgid "Auto"
+msgstr "Automatisch"
+
+#: includes/admin-components-i18n.php:189
+msgid "Automatic (visible content)"
+msgstr "Automatisch (sichtbarer Inhalt)"
+
+#: includes/admin-components-i18n.php:19
+msgid "Axes"
+msgstr "Achsen"
+
+#: includes/admin-components-i18n.php:20
+msgid "Background"
+msgstr "Hintergrund"
+
+#: includes/admin-components-i18n.php:21
+msgid "Background position"
+msgstr "Hintergrundposition"
+
+#: includes/admin-components-i18n.php:22
+msgid "Background repeat"
+msgstr "Hintergrundwiederholung"
+
+#: includes/admin-components-i18n.php:23
+msgid "Background size"
+msgstr "Hintergrundgröße"
+
+#: includes/admin-components-i18n.php:24
+msgid "Baseline"
+msgstr "Grundlinie"
+
+#: includes/blocks/i18n/block-json-strings.php:12
+msgctxt "block description"
+msgid ""
+"A flexible layout wrapper with inner blocks, background layers, and optional "
+"shape dividers."
+msgstr ""
+"Ein flexibles Layout-Wrapper mit inneren Blöcken, Hintergrundebenen und "
+"optionalen Form-Trennern."
+
+#: includes/blocks/i18n/block-json-strings.php:24
+msgctxt "block description"
+msgid "Button trigger to open or close a floating overlay by target post."
+msgstr ""
+"Schaltfläche zum Öffnen oder Schließen eines schwebenden Overlays nach "
+"Zielbeitrag."
+
+#: includes/blocks/i18n/block-json-strings.php:18
+msgctxt "block description"
+msgid "Overlay content panel with layout controls and inner blocks."
+msgstr "Overlay-Inhaltsbereich mit Layoutsteuerung und inneren Blöcken."
+
+#: includes/blocks/i18n/block-json-strings.php:21
+msgctxt "block description"
+msgid "Root wrapper for a floating overlay resource with backdrop and panel."
+msgstr ""
+"Stamm-Wrapper für eine schwebende Overlay-Ressource mit Hintergrund und "
+"Panel."
+
+#: includes/blocks/i18n/block-json-strings.php:15
+msgctxt "block description"
+msgid ""
+"Vector or image icon with optional link, sizing, rotation, and hover colors."
+msgstr ""
+"Vektor- oder Bildsymbol mit optionalem Link, Größe, Drehung und Hover-Farben."
+
+#: includes/admin-components-i18n.php:177
+msgid "Block spacing"
+msgstr "Block-Abstand"
+
+#: includes/blocks/i18n/block-json-strings.php:14
+msgctxt "block title"
+msgid "Advanced icon"
+msgstr "Erweitertes Symbol"
+
+#: includes/blocks/i18n/block-json-strings.php:11
+msgctxt "block title"
+msgid "Container"
+msgstr "Container"
+
+#: includes/blocks/i18n/block-json-strings.php:17
+msgctxt "block title"
+msgid "Overlay panel"
+msgstr "Overlay-Panel"
+
+#: includes/blocks/i18n/block-json-strings.php:20
+msgctxt "block title"
+msgid "Overlay shell"
+msgstr "Overlay-Hülle"
+
+#: includes/blocks/i18n/block-json-strings.php:23
+msgctxt "block title"
+msgid "Overlay toggle"
+msgstr "Overlay-Umschalter"
+
+#: includes/settings/page.php:72
+msgid "Blocks"
+msgstr "Blöcke"
+
+#: includes/admin-components-i18n.php:25
+msgid "Bottom"
+msgstr "Unten"
+
+#: includes/admin-components-i18n.php:267
+msgid "Bottom divider"
+msgstr "Trenner unten"
+
+#: includes/admin-components-i18n.php:26
+msgid "Bottom left"
+msgstr "Unten links"
+
+#: includes/admin-components-i18n.php:27
+msgid "Bottom right"
+msgstr "Unten rechts"
+
+#: includes/admin-components-i18n.php:28
+msgid "Categories"
+msgstr "Kategorien"
+
+#: includes/admin-components-i18n.php:29
+msgid "Center"
+msgstr "Mitte"
+
+#: includes/admin-components-i18n.php:30
+msgid "Children size"
+msgstr "Größe der Kindelemente"
+
+#: includes/admin-components-i18n.php:31
+msgid "Choose icon"
+msgstr "Symbol wählen"
+
+#: includes/admin-components-i18n.php:32
+msgid "Clip"
+msgstr "Ausschnitt"
+
+#: includes/admin-components-i18n.php:33
+msgid "Close"
+msgstr "Schließen"
+
+#: includes/admin-components-i18n.php:290
+#: includes/post-types/overlay/admin-list-columns.php:23
+msgid "Close trigger class"
+msgstr "Schließen-Auslöser-Klasse"
+
+#: includes/admin-components-i18n.php:34
+msgid "Color"
+msgstr "Farbe"
+
+#: includes/admin-components-i18n.php:35
+msgid "Column"
+msgstr "Spalte"
+
+#: includes/admin-components-i18n.php:36
+msgid "Column gap"
+msgstr "Spaltenabstand"
+
+#: includes/admin-components-i18n.php:37
+msgid "Column reverse"
+msgstr "Spalte umkehren"
+
+#: includes/admin-components-i18n.php:38
+msgid "Coming soon"
+msgstr "Demnächst"
+
+#: includes/admin-components-i18n.php:39
+msgid "Contain"
+msgstr "Enthalten"
+
+#: includes/admin-components-i18n.php:40 includes/settings/blocks.php:24
+msgid "Container"
+msgstr "Container"
+
+#: includes/admin-components-i18n.php:41
+msgid "Container width"
+msgstr "Containerbreite"
+
+#: includes/admin-components-i18n.php:42
+msgid "Content width"
+msgstr "Inhaltsbreite"
+
+#: includes/admin-components-i18n.php:43
+msgid "Context"
+msgstr "Kontext"
+
+#: includes/admin-components-i18n.php:44
+msgid "Copied"
+msgstr "Kopiert"
+
+#: includes/admin-components-i18n.php:45
+#: includes/post-types/overlay/admin-list-columns.php:58
+msgid "Copy"
+msgstr "Kopieren"
+
+#: includes/settings/page.php:112
+msgid "Core block extensions"
+msgstr "Erweiterungen für Core-Blöcke"
+
+#. Settings API notice when regenerating breakpoint CSS files failed.
+#: includes/responsive-breakpoints-css/generate.php:126
+msgid ""
+"Could not write responsive CSS files under uploads. Check file permissions "
+"and the server error log."
+msgstr ""
+"Die responsiven CSS-Dateien konnten nicht im Uploads-Ordner geschrieben "
+"werden. Prüfe die Dateiberechtigungen und das Server-Fehlerprotokoll."
+
+#: includes/admin-components-i18n.php:46
+msgid "Cover"
+msgstr "Abdecken"
+
+#: includes/admin-components-i18n.php:47 includes/admin-components-i18n.php:270
+msgid "Curve"
+msgstr "Kurve"
+
+#: includes/admin-components-i18n.php:271
+msgid "Curve Asymmetrical"
+msgstr "Asymmetrische Kurve"
+
+#: includes/admin-components-i18n.php:272
+msgid "Curve Asymmetrical Reverse"
+msgstr "Asymmetrische Kurve umgekehrt"
+
+#: includes/admin-components-i18n.php:273
+msgid "Curve Reverse"
+msgstr "Kurve umgekehrt"
+
+#: includes/admin-components-i18n.php:274
+msgid "Curves"
+msgstr "Kurven"
+
+#: includes/admin-components-i18n.php:275
+msgid "Curves Opacity"
+msgstr "Deckkraft der Kurven"
+
+#: includes/admin-components-i18n.php:48
+msgid "Custom"
+msgstr "Benutzerdefiniert"
+
+#: includes/settings/page.php:173
+msgid "Custom blocks"
+msgstr "Benutzerdefinierte Blöcke"
+
+#: includes/settings/page.php:273
+msgid "Custom breakpoint CSS"
+msgstr "Benutzerdefiniertes Breakpoint-CSS"
+
+#: includes/admin-components-i18n.php:190
+msgid "Custom label (aria-label)"
+msgstr "Benutzerdefinierte Beschriftung (aria-label)"
+
+#: includes/admin-components-i18n.php:230
+msgid "Custom size"
+msgstr "Benutzerdefinierte Größe"
+
+#: includes/admin-components-i18n.php:49
+msgid "Custom SVG"
+msgstr "Benutzerdefiniertes SVG"
+
+#: includes/admin-components-i18n.php:172
+msgid "Custom values require a newer editor (UnitControl)."
+msgstr "Benutzerdefinierte Werte erfordern einen neueren Editor (UnitControl)."
+
+#: includes/admin-components-i18n.php:184
+msgid "Decorative (hidden from assistive tech)"
+msgstr "Dekorativ (für Hilfstechnologien ausgeblendet)"
+
+#: includes/admin-components-i18n.php:50
+msgid "Default"
+msgstr "Standard"
+
+#. %d: default breakpoint width in pixels.
+#: includes/settings/page.php:310 includes/settings/page.php:333
+msgid "Default: %d (px)."
+msgstr "Standard: %d (px)."
+
+#: includes/admin-components-i18n.php:51
+msgid "Delay"
+msgstr "Verzögerung"
+
+#: includes/settings/page.php:245
+msgid "Device preview selector"
+msgstr "Gerätevorschau-Auswahl"
+
+#: includes/admin-components-i18n.php:52
+msgid "Dimensions"
+msgstr "Abmessungen"
+
+#: includes/admin-components-i18n.php:53
+msgid "Direction"
+msgstr "Richtung"
+
+#: includes/admin-components-i18n.php:198
+msgid "Direction (from)"
+msgstr "Richtung (von)"
+
+#: includes/admin-components-i18n.php:199
+msgid "Direction (to)"
+msgstr "Richtung (bis)"
+
+#: includes/admin-components-i18n.php:54
+msgid "Display"
+msgstr "Anzeige"
+
+#: includes/admin-components-i18n.php:55
+msgid "Distance"
+msgstr "Abstand"
+
+#: includes/admin-components-i18n.php:56
+msgid "Duration"
+msgstr "Dauer"
+
+#: includes/admin-components-i18n.php:201
+msgid "Ease"
+msgstr "Ease"
+
+#: includes/admin-components-i18n.php:202
+msgid "Ease In"
+msgstr "Ease In"
+
+#: includes/admin-components-i18n.php:203
+msgid "Ease In Out"
+msgstr "Ease In Out"
+
+#: includes/admin-components-i18n.php:204
+msgid "Ease Out"
+msgstr "Ease Out"
+
+#: includes/admin-components-i18n.php:200
+msgid "Easing"
+msgstr "Easing"
+
+#: includes/settings/page.php:241
+msgid "Editor toolbar"
+msgstr "Editor-Symbolleiste"
+
+#: includes/admin-components-i18n.php:195
+msgid "Element ID (aria-labelledby)"
+msgstr "Element-ID (aria-labelledby)"
+
+#. %s: Human-readable feature name (settings card title).
+#: includes/settings/page.php:118
+#, php-format
+msgid "Enable %s"
+msgstr "%s aktivieren"
+
+#. %s: Human-readable block name (settings card title).
+#: includes/settings/page.php:182
+#, php-format
+msgid "Enable %s block"
+msgstr "Block „%s“ aktivieren"
+
+#: includes/settings/page.php:285
+msgid "Enable custom breakpoint CSS generation"
+msgstr "Erzeugung von benutzerdefiniertem Breakpoint-CSS aktivieren"
+
+#: includes/settings/page.php:257
+msgid "Enable device preview selector in the editor toolbar"
+msgstr "Gerätevorschau-Auswahl in der Editor-Symbolleiste aktivieren"
+
+#: includes/settings/page.php:53
+msgid ""
+"Enables controls to hide blocks on desktop, tablet, or mobile on supported "
+"core text blocks in the block editor, so you can tailor what visitors see on "
+"each viewport."
+msgstr ""
+"Aktiviert Steuerungen, um Blöcke auf Desktop, Tablet oder Mobil in "
+"unterstützten Core-Textblöcken im Block-Editor auszublenden, damit du die "
+"Darstellung je Ansicht anpassen kannst."
+
+#: includes/settings/page.php:52
+msgid ""
+"Enables controls to set different font sizes for mobile and tablet on "
+"supported core text blocks in the block editor, using the theme’s font size "
+"presets where available."
+msgstr ""
+"Aktiviert Steuerungen für unterschiedliche Schriftgrößen auf Mobil und "
+"Tablet in unterstützten Core-Textblöcken im Block-Editor und nutzt die "
+"Schriftgrößen-Voreinstellungen des Themes, sofern vorhanden."
+
+#: includes/settings/page.php:51
+msgid ""
+"Enables controls to set different margin and padding for mobile and tablet "
+"on supported core text blocks in the block editor, using the theme’s font "
+"size presets where available."
+msgstr ""
+"Aktiviert Steuerungen für unterschiedliche Außen- und Innenabstände auf "
+"Mobil und Tablet in unterstützten Core-Textblöcken im Block-Editor und nutzt "
+"die Schriftgrößen-Voreinstellungen des Themes, sofern vorhanden."
+
+#: includes/settings/page.php:54
+msgid ""
+"Enables entrance and motion options for supported core text blocks in the "
+"block editor."
+msgstr ""
+"Aktiviert Eintritts- und Bewegungsoptionen für unterstützte Core-Textblöcke "
+"im Block-Editor."
+
+#: includes/settings/page.php:55
+msgid ""
+"Enables position, z-index, overflow, and inset controls for supported core "
+"text blocks in the block editor."
+msgstr ""
+"Aktiviert Steuerungen für Position, z-index, Überlauf und Inset in "
+"unterstützten Core-Textblöcken im Block-Editor."
+
+#: includes/settings/page.php:56
+msgid ""
+"Enables the Overlay custom post type, overlay blocks (shell, panel, toggle), "
+"and overlay-specific features including placement, presets, and animations."
+msgstr ""
+"Aktiviert den benutzerdefinierten Beitragstyp „Overlay“, Overlay-Blöcke "
+"(Shell, Panel, Toggle) und Overlay-spezifische Funktionen wie Platzierung, "
+"Voreinstellungen und Animationen."
+
+#: includes/admin-components-i18n.php:57
+msgid "End"
+msgstr "Ende"
+
+#: includes/admin-components-i18n.php:58
+msgid "Equal"
+msgstr "Gleich"
+
+#: includes/admin-components-i18n.php:191
+msgid "Existing element (aria-labelledby)"
+msgstr "Vorhandenes Element (aria-labelledby)"
+
+#. Description of the plugin
+msgid ""
+"Extends native Gutenberg blocks and provides custom layout and UI blocks."
+msgstr ""
+"Erweitert native Gutenberg-Blöcke und stellt benutzerdefinierte Layout- und "
+"UI-Blöcke bereit."
+
+#: includes/settings/page.php:66
+msgid "Extensions"
+msgstr "Erweiterungen"
+
+#: includes/admin-components-i18n.php:291
+msgid "External trigger classes"
+msgstr "Externe Auslöser-Klassen"
+
+#: includes/admin-components-i18n.php:207
+msgid "Fade"
+msgstr "Überblenden"
+
+#: includes/admin-components-i18n.php:59
+msgid "Fill"
+msgstr "Füllen"
+
+#: includes/admin-components-i18n.php:165
+msgid "Filter:"
+msgstr "Filter:"
+
+#: includes/admin-components-i18n.php:60
+msgid "Fixed"
+msgstr "Fest"
+
+#: includes/admin-components-i18n.php:61
+msgid "Flex"
+msgstr "Flex"
+
+#: includes/settings/blocks.php:25
+msgid ""
+"Flexible layout wrapper with inner blocks, background media, and shape "
+"dividers."
+msgstr ""
+"Flexibles Layout-Wrapper mit inneren Blöcken, Hintergrundmedien und Form-"
+"Trennern."
+
+#: includes/admin-components-i18n.php:268
+msgid "Flip (horizontal)"
+msgstr "Spiegeln (horizontal)"
+
+#: includes/admin-components-i18n.php:208
+msgid "Flip Horizontal"
+msgstr "Horizontal spiegeln"
+
+#: includes/admin-components-i18n.php:209
+msgid "Flip Vertical"
+msgstr "Vertikal spiegeln"
+
+#: includes/admin-components-i18n.php:62
+msgid "Floating"
+msgstr "Schwebend"
+
+#: includes/settings/page.php:47 includes/post-types/overlay/register.php:31
+msgid "Floating overlays"
+msgstr "Schwebende Overlays"
+
+#: includes/admin-components-i18n.php:63
+msgid "Footer"
+msgstr "Fußzeile"
+
+#: includes/admin-components-i18n.php:64
+msgid "Full"
+msgstr "Voll"
+
+#: includes/admin/plugin-list.php:23
+msgid "Get help"
+msgstr "Hilfe erhalten"
+
+#: includes/admin-components-i18n.php:66
+msgid "Grid"
+msgstr "Raster"
+
+#: includes/admin-components-i18n.php:65
+msgid "Header"
+msgstr "Kopfzeile"
+
+#: includes/admin-components-i18n.php:67
+msgid "Height"
+msgstr "Höhe"
+
+#: includes/admin-components-i18n.php:68
+msgid "Hidden"
+msgstr "Versteckt"
+
+#: includes/admin-components-i18n.php:261
+msgid "Hide on Desktop"
+msgstr "Auf Desktop ausblenden"
+
+#: includes/admin-components-i18n.php:262
+msgid "Hide on Mobile"
+msgstr "Auf Mobilgerät ausblenden"
+
+#: includes/admin-components-i18n.php:263
+msgid "Hide on Tablet"
+msgstr "Auf Tablet ausblenden"
+
+#: includes/admin-components-i18n.php:236
+msgid "Hover background (CSS)"
+msgstr "Hintergrundfarbe beim Hover (CSS)"
+
+#: includes/admin-components-i18n.php:69
+msgid "Hover color"
+msgstr "Hover-Farbe"
+
+#: includes/admin-components-i18n.php:237
+msgid "Hover text color (CSS)"
+msgstr "Hover-Textfarbe (CSS)"
+
+#: includes/admin-components-i18n.php:70
+msgid "HTML tag"
+msgstr "HTML-Tag"
+
+#. URI of the plugin
+msgid "https://github.com/entumas/tms-block-kit"
+msgstr "https://github.com/entumas/tms-block-kit"
+
+#. Author URI of the plugin
+msgid "https://tumasmuntane.com/"
+msgstr "https://tumasmuntane.com/"
+
+#: includes/admin-components-i18n.php:71
+msgid "Icon"
+msgstr "Symbol"
+
+#: includes/admin-components-i18n.php:72
+msgid "Image"
+msgstr "Bild"
+
+#: includes/settings/navigation.php:173
+msgid "Inactive"
+msgstr "Inaktiv"
+
+#: includes/admin-components-i18n.php:193
+msgid "Indicates whether assistive tech should treat the overlay as modal."
+msgstr ""
+"Gibt an, ob assistive Technologien das Overlay als modal behandeln sollen."
+
+#: includes/admin-components-i18n.php:233
+msgid "Inner max width"
+msgstr "Maximale Innenbreite"
+
+#: includes/admin-components-i18n.php:73
+msgid "Insert icon"
+msgstr "Symbol einfügen"
+
+#: includes/admin-components-i18n.php:74
+msgid "Inset"
+msgstr "Inset"
+
+#: includes/admin-components-i18n.php:269
+msgid "Invert (vertical)"
+msgstr "Vertikal umkehren"
+
+#: includes/admin-components-i18n.php:75
+msgid "Justify"
+msgstr "Blocksatz"
+
+#: includes/admin-components-i18n.php:76
+msgid "Justify content"
+msgstr "Inhalt ausrichten"
+
+#: includes/admin-components-i18n.php:194
+msgid "Label text (aria-label)"
+msgstr "Beschriftungstext (aria-label)"
+
+#: includes/admin-components-i18n.php:83
+msgid "Layer"
+msgstr "Ebene"
+
+#: includes/admin-components-i18n.php:77
+msgid "Layout"
+msgstr "Layout"
+
+#: includes/admin-components-i18n.php:78
+msgid "Layout preset"
+msgstr "Layout-Voreinstellung"
+
+#: includes/admin/plugin-list.php:29
+msgid "Leave a review"
+msgstr "Bewertung hinterlassen"
+
+#: includes/settings/page.php:340
+msgid "Leave empty on save to reset to the default."
+msgstr "Beim Speichern leer lassen, um auf den Standard zurückzusetzen."
+
+#: includes/admin-components-i18n.php:79
+msgid "Left"
+msgstr "Links"
+
+#: includes/admin-components-i18n.php:205
+msgid "Linear"
+msgstr "Linear"
+
+#: includes/admin-components-i18n.php:80
+msgid "Link"
+msgstr "Link"
+
+#: includes/admin-components-i18n.php:250
+msgid "Link axes"
+msgstr "Achsen verknüpfen"
+
+#: includes/admin-components-i18n.php:243
+msgid "Link rel (optional)"
+msgstr "Link rel (optional)"
+
+#: includes/admin-components-i18n.php:178
+msgid "Link sides"
+msgstr "Seiten verknüpfen"
+
+#: includes/admin-components-i18n.php:81
+msgid "Linked"
+msgstr "Verknüpft"
+
+#: includes/admin-components-i18n.php:82
+msgid "List"
+msgstr "Liste"
+
+#: includes/admin-components-i18n.php:84
+msgid "Load more"
+msgstr "Mehr laden"
+
+#: includes/admin-components-i18n.php:85
+msgid "Loading…"
+msgstr "Wird geladen…"
+
+#: includes/admin-components-i18n.php:86
+msgid "Max width"
+msgstr "Maximale Breite"
+
+#: includes/admin-components-i18n.php:87
+msgid "Meaningful"
+msgstr "Bedeutsam"
+
+#: includes/admin-components-i18n.php:169
+msgid "Media upload controls are not available in this editor context."
+msgstr ""
+"Medien-Upload-Steuerungen sind in diesem Editor-Kontext nicht verfügbar."
+
+#: includes/admin-components-i18n.php:88
+msgid "Minimum height"
+msgstr "Mindesthöhe"
+
+#: includes/settings/page.php:293
+msgid "Mobile and tablet breakpoint fields"
+msgstr "Felder für Mobil- und Tablet-Breakpoints"
+
+#: includes/settings/page.php:294
+msgid "Mobile breakpoint"
+msgstr "Mobil-Breakpoint"
+
+#: includes/admin-components-i18n.php:89
+msgid "Modal"
+msgstr "Modal"
+
+#: includes/admin-components-i18n.php:192
+msgid "Modal dialog"
+msgstr "Modaler Dialog"
+
+#: includes/admin-components-i18n.php:166
+msgid "No icons match your search."
+msgstr "Keine Symbole entsprechen deiner Suche."
+
+#: includes/admin-components-i18n.php:91
+msgid "No repeat"
+msgstr "Nicht wiederholen"
+
+#: includes/admin-components-i18n.php:256
+msgid "No typography sizes were found in WordPress."
+msgstr "In WordPress wurden keine Typografie-Größen gefunden."
+
+#: includes/admin-components-i18n.php:93
+msgid "No wrap"
+msgstr "Kein Umbruch"
+
+#: includes/admin-components-i18n.php:90 includes/admin-components-i18n.php:187
+msgid "None"
+msgstr "Keine"
+
+#: includes/admin-components-i18n.php:92
+msgid "Normal"
+msgstr "Normal"
+
+#: includes/admin-components-i18n.php:94
+msgid "Object fit"
+msgstr "Objektanpassung"
+
+#: includes/admin-components-i18n.php:95
+msgid "Object position"
+msgstr "Objektposition"
+
+#: includes/admin-components-i18n.php:96
+msgid "Offcanvas"
+msgstr "Off-Canvas"
+
+#: includes/admin-components-i18n.php:97
+msgid "Open"
+msgstr "Öffnen"
+
+#: includes/admin-components-i18n.php:98
+msgid "Open in new tab"
+msgstr "In neuem Tab öffnen"
+
+#: includes/admin-components-i18n.php:294
+#: includes/post-types/overlay/admin-list-columns.php:20
+msgid "Open trigger class"
+msgstr "Öffnen-Auslöser-Klasse"
+
+#: includes/admin-components-i18n.php:99
+msgid "Output location"
+msgstr "Ausgabeort"
+
+#: includes/admin-components-i18n.php:100
+msgid "Overflow"
+msgstr "Überlauf"
+
+#: includes/admin-components-i18n.php:101
+msgid "Overflow X"
+msgstr "Überlauf X"
+
+#: includes/admin-components-i18n.php:102
+msgid "Overflow Y"
+msgstr "Überlauf Y"
+
+#: includes/admin-components-i18n.php:103
+#: includes/post-types/overlay/register.php:30
+#: includes/post-types/overlay/register.php:32
+msgid "Overlay"
+msgstr "Overlay"
+
+#: includes/admin-components-i18n.php:218
+msgid "Overlay animation"
+msgstr "Overlay-Animation"
+
+#: includes/admin-components-i18n.php:104
+msgid "Overlay opacity"
+msgstr "Deckkraft der Überlagerung"
+
+#: includes/post-types/overlay/register.php:29
+msgid "Overlays"
+msgstr "Overlays"
+
+#: includes/admin-components-i18n.php:105
+msgid "Placement"
+msgstr "Platzierung"
+
+#: includes/admin-components-i18n.php:214
+msgid "Play repeatedly on scroll"
+msgstr "Beim Scrollen wiederholt abspielen"
+
+#: includes/utilities.php:23
+msgid "Plugin"
+msgstr "Plugin"
+
+#: includes/admin-components-i18n.php:106 includes/settings/page.php:46
+msgid "Position"
+msgstr "Position"
+
+#: includes/settings/sanitize.php:88
+msgid ""
+"Position was enabled automatically because Floating overlays requires it."
+msgstr ""
+"Die Position wurde automatisch aktiviert, da schwebende Overlays dies "
+"erfordern."
+
+#: includes/admin-components-i18n.php:107
+msgid "Preview"
+msgstr "Vorschau"
+
+#: includes/admin-components-i18n.php:213
+msgid "Preview animation"
+msgstr "Animationsvorschau"
+
+#: includes/admin-components-i18n.php:108
+msgid "Relative"
+msgstr "Relativ"
+
+#: includes/admin-components-i18n.php:109
+msgid "Remove image"
+msgstr "Bild entfernen"
+
+#: includes/admin-components-i18n.php:110
+msgid "Remove media"
+msgstr "Medien entfernen"
+
+#: includes/admin-components-i18n.php:111
+msgid "Repeat"
+msgstr "Wiederholen"
+
+#: includes/admin-components-i18n.php:112
+msgid "Repeat X"
+msgstr "Wiederholen X"
+
+#: includes/admin-components-i18n.php:113
+msgid "Repeat Y"
+msgstr "Wiederholen Y"
+
+#: includes/admin-components-i18n.php:114
+msgid "Replace"
+msgstr "Ersetzen"
+
+#: includes/admin-components-i18n.php:115
+msgid "Reset"
+msgstr "Zurücksetzen"
+
+#: includes/admin-components-i18n.php:222
+msgid "Reset appearance"
+msgstr "Erscheinungsbild zurücksetzen"
+
+#: includes/admin-components-i18n.php:215
+msgid "Reset delay"
+msgstr "Verzögerung zurücksetzen"
+
+#: includes/admin-components-i18n.php:216
+msgid "Reset distance"
+msgstr "Abstand zurücksetzen"
+
+#: includes/admin-components-i18n.php:217
+msgid "Reset duration"
+msgstr "Dauer zurücksetzen"
+
+#: includes/admin-components-i18n.php:223
+msgid "Reset icon size to 48px"
+msgstr "Symbolgröße auf 48px zurücksetzen"
+
+#: includes/admin-components-i18n.php:252
+msgid "Reset Position"
+msgstr "Position zurücksetzen"
+
+#: includes/admin-components-i18n.php:224
+msgid "Reset rotation"
+msgstr "Drehung zurücksetzen"
+
+#: includes/admin-components-i18n.php:225
+msgid "Reset size"
+msgstr "Größe zurücksetzen"
+
+#: includes/settings/page.php:267
+msgid "Responsive CSS breakpoints"
+msgstr "Responsive CSS-Breakpoints"
+
+#. Settings API notice after breakpoint CSS was rebuilt under uploads.
+#: includes/responsive-breakpoints-css/generate.php:138
+msgid "Responsive CSS files were regenerated from bundled plugin styles."
+msgstr ""
+"Die responsiven CSS-Dateien wurden aus den mitgelieferten Plugin-Styles neu "
+"erstellt."
+
+#: includes/settings/page.php:43
+msgid "Responsive font size"
+msgstr "Responsive Schriftgröße"
+
+#: includes/settings/page.php:42
+msgid "Responsive spacing"
+msgstr "Responsive Abstände"
+
+#: includes/admin-components-i18n.php:260
+msgid "Responsive Visibility"
+msgstr "Responsive Sichtbarkeit"
+
+#: includes/settings/page.php:44
+msgid "Responsive visibility"
+msgstr "Responsive Sichtbarkeit"
+
+#: includes/settings/page.php:96
+msgid ""
+"Responsive visibility is currently inactive. Consider enabling it for better "
+"control over overlay panel visibility across devices."
+msgstr ""
+"Die responsive Sichtbarkeit ist derzeit deaktiviert. Aktivieren Sie sie, um "
+"die Sichtbarkeit des Overlay-Panels auf verschiedenen Geräten besser steuern "
+"zu können."
+
+#: includes/admin-components-i18n.php:206
+msgid "Reverse flip direction"
+msgstr "Spiegelrichtung umkehren"
+
+#: includes/admin-components-i18n.php:116
+msgid "Right"
+msgstr "Rechts"
+
+#: includes/admin-components-i18n.php:186
+msgid "Role"
+msgstr "Rolle"
+
+#: includes/admin-components-i18n.php:226
+msgid "Rotation (degrees)"
+msgstr "Drehung (Grad)"
+
+#: includes/admin-components-i18n.php:117
+msgid "Round"
+msgstr "Abgerundet"
+
+#: includes/admin-components-i18n.php:118
+msgid "Row"
+msgstr "Zeile"
+
+#: includes/admin-components-i18n.php:119
+msgid "Row gap"
+msgstr "Zeilenabstand"
+
+#: includes/admin-components-i18n.php:120
+msgid "Row reverse"
+msgstr "Zeile umkehren"
+
+#: includes/settings/page.php:21
+msgid "Save Changes"
+msgstr "Änderungen speichern"
+
+#: includes/admin-components-i18n.php:293
+msgid "Save or publish this overlay to generate trigger classes."
+msgstr ""
+"Speichere oder veröffentliche dieses Overlay, um Auslöser-Klassen zu "
+"erzeugen."
+
+#: includes/admin-components-i18n.php:121
+msgid "Scale down"
+msgstr "Verkleinern"
+
+#: includes/admin-components-i18n.php:122
+msgid "Scroll"
+msgstr "Scrollen"
+
+#: includes/admin-components-i18n.php:219 includes/settings/page.php:45
+msgid "Scroll animation"
+msgstr "Scrollanimation"
+
+#: includes/admin-components-i18n.php:123
+msgid "Search"
+msgstr "Suchen"
+
+#: includes/admin-components-i18n.php:124
+msgid "Search icons"
+msgstr "Symbole suchen"
+
+#: includes/admin-components-i18n.php:129
+msgid "Select shape"
+msgstr "Form wählen"
+
+#: includes/admin-components-i18n.php:125
+msgid "Selected image"
+msgstr "Ausgewähltes Bild"
+
+#: includes/admin-components-i18n.php:126
+msgid "Selected poster"
+msgstr "Ausgewähltes Poster"
+
+#: includes/admin-components-i18n.php:127
+msgid "Selected SVG"
+msgstr "Ausgewähltes SVG"
+
+#: includes/admin-components-i18n.php:128
+msgid "Selected video"
+msgstr "Ausgewähltes Video"
+
+#: includes/admin-components-i18n.php:130
+msgid "Set custom SVG"
+msgstr "Benutzerdefiniertes SVG festlegen"
+
+#: includes/admin-components-i18n.php:131
+msgid "Set image"
+msgstr "Bild festlegen"
+
+#: includes/admin-components-i18n.php:132
+msgid "Set poster"
+msgstr "Poster festlegen"
+
+#: includes/settings/page.php:268
+msgid ""
+"Set the mobile and tablet viewport widths (in pixels) used when the plugin "
+"generates custom responsive CSS from its bundled stylesheets and saves the "
+"files in wp-content/uploads."
+msgstr ""
+"Lege die Viewport-Breiten für Mobilgerät und Tablet (in Pixeln) fest, die "
+"das Plugin beim Erzeugen des benutzerdefinierten responsiven CSS aus seinen "
+"gebündelten Stylesheets verwendet und die Dateien in wp-content/uploads "
+"speichert."
+
+#: includes/admin-components-i18n.php:133
+msgid "Set video"
+msgstr "Video festlegen"
+
+#: includes/settings/page.php:78 includes/settings/hooks.php:39
+msgid "Settings"
+msgstr "Einstellungen"
+
+#: includes/admin-components-i18n.php:266
+msgid "Shape dividers"
+msgstr "Form-Trenner"
+
+#. 1: Number of icons currently visible in the picker. 2: Total number of icon items available.
+#: includes/admin-components-i18n.php:164
+#, php-format
+msgid "Showing %1$d of %2$d icon items"
+msgstr "%1$d von %2$d Symbol-Elementen werden angezeigt"
+
+#: includes/admin-components-i18n.php:134
+msgid "Size"
+msgstr "Größe"
+
+#: includes/admin-components-i18n.php:210
+msgid "Slide"
+msgstr "Gleiten"
+
+#: includes/admin-components-i18n.php:135
+msgid "Space"
+msgstr "Abstand"
+
+#: includes/admin-components-i18n.php:136
+msgid "Space around"
+msgstr "Abstand ringsum"
+
+#: includes/admin-components-i18n.php:137
+msgid "Space between"
+msgstr "Abstand dazwischen"
+
+#: includes/admin-components-i18n.php:138
+msgid "Space evenly"
+msgstr "Gleichmäßiger Abstand"
+
+#: includes/settings/blocks.php:29
+msgid ""
+"Standalone icon block with vector library support and optional image "
+"fallback."
+msgstr ""
+"Eigenständiger Symbol-Block mit Vektorbibliothek und optionalem Bild-"
+"Fallback."
+
+#: includes/admin-components-i18n.php:139
+msgid "Start"
+msgstr "Start"
+
+#: includes/admin-components-i18n.php:140
+msgid "Static"
+msgstr "Statisch"
+
+#: includes/admin-components-i18n.php:141
+msgid "Sticky"
+msgstr "Sticky"
+
+#: includes/admin-components-i18n.php:142
+msgid "Stretch"
+msgstr "Strecken"
+
+#: includes/admin-components-i18n.php:143
+msgid "Style"
+msgstr "Stil"
+
+#: includes/settings/page.php:317
+msgid "Tablet breakpoint"
+msgstr "Tablet-Breakpoint"
+
+#: includes/admin-components-i18n.php:144
+msgid "Target"
+msgstr "Ziel"
+
+#: includes/admin-components-i18n.php:145
+msgid "Text"
+msgstr "Text"
+
+#: includes/admin-components-i18n.php:276
+#: includes/admin-components-i18n.php:284
+msgid "Tilt"
+msgstr "Neigung"
+
+#: includes/admin-components-i18n.php:277
+msgid "Tilt Opacity"
+msgstr "Deckkraft der Neigung"
+
+#. Name of the plugin
+#: includes/settings/hooks.php:24 includes/settings/hooks.php:25
+msgid "TMS Block Kit"
+msgstr "TMS Block Kit"
+
+#: includes/blocks/block-categories.php:14
+msgid "TMS Blocks"
+msgstr "TMS-Blöcke"
+
+#: includes/admin-components-i18n.php:146
+msgid "Toggle"
+msgstr "Umschalten"
+
+#: includes/admin-components-i18n.php:147
+msgid "Top"
+msgstr "Oben"
+
+#: includes/admin-components-i18n.php:285
+msgid "Top divider"
+msgstr "Trenner oben"
+
+#: includes/admin-components-i18n.php:148
+msgid "Top left"
+msgstr "Oben links"
+
+#: includes/admin-components-i18n.php:149
+msgid "Top right"
+msgstr "Oben rechts"
+
+#: includes/admin-components-i18n.php:278
+msgid "Triangle"
+msgstr "Dreieck"
+
+#: includes/admin-components-i18n.php:279
+msgid "Triangle Asymmetrical"
+msgstr "Asymmetrisches Dreieck"
+
+#: includes/admin-components-i18n.php:280
+msgid "Triangle Curved"
+msgstr "Gebogenes Dreieck"
+
+#: includes/admin-components-i18n.php:281
+msgid "Triangle Opacity"
+msgstr "Deckkraft des Dreiecks"
+
+#: includes/admin-components-i18n.php:282
+#: includes/admin-components-i18n.php:286
+msgid "Triangles"
+msgstr "Dreiecke"
+
+#. Author of the plugin
+msgid "Tumàs Muntané"
+msgstr "Tumàs Muntané"
+
+#: includes/admin-components-i18n.php:150
+msgid "Type"
+msgstr "Typ"
+
+#: includes/admin-components-i18n.php:151
+msgid "Type options"
+msgstr "Typoptionen"
+
+#: includes/admin-components-i18n.php:257
+msgid "Typography components are not available in this editor."
+msgstr "Typografie-Komponenten sind in diesem Editor nicht verfügbar."
+
+#: includes/utilities.php:65
+msgid "unknown"
+msgstr "unbekannt"
+
+#: includes/admin-components-i18n.php:251
+msgid "Unlink axes"
+msgstr "Achsenverknüpfung aufheben"
+
+#: includes/admin-components-i18n.php:179
+msgid "Unlink sides"
+msgstr "Seitenverknüpfung aufheben"
+
+#: includes/admin-components-i18n.php:152
+msgid "URL"
+msgstr "URL"
+
+#: includes/admin-components-i18n.php:283
+msgid ""
+"Use a clean SVG divider: viewBox 0 0 1000 100, preserveAspectRatio=\"none\", "
+"fill/stroke with currentColor, no IDs/scripts/styles."
+msgstr ""
+"Verwende einen sauberen SVG-Trenner: viewBox 0 0 1000 100, "
+"preserveAspectRatio=\"none\", Füllung/Strich mit currentColor, keine "
+"IDs/Skripte/Styles."
+
+#: includes/admin-components-i18n.php:229
+msgid "Use as CSS background"
+msgstr "Als CSS-Hintergrund verwenden"
+
+#: includes/admin-components-i18n.php:240
+msgid "Use media image instead of vector"
+msgstr "Medienbild statt Vektor verwenden"
+
+#: includes/settings/page.php:269
+msgid ""
+"Use this when your project or theme breakpoints differ from the plugin "
+"defaults, so the generated responsive CSS aligns with your site."
+msgstr ""
+"Nutze dies, wenn die Breakpoints deines Projekts oder Themes von den Plugin-"
+"Standardwerten abweichen, damit das erzeugte responsive CSS zu deiner "
+"Website passt."
+
+#: includes/admin-components-i18n.php:153
+msgid "Video"
+msgstr "Video"
+
+#: includes/admin-components-i18n.php:154
+msgid "Visible"
+msgstr "Sichtbar"
+
+#: includes/admin/plugin-list.php:17
+msgid "Visit plugin site"
+msgstr "Plugin-Website besuchen"
+
+#: includes/admin-components-i18n.php:287
+msgid "Waves"
+msgstr "Wellen"
+
+#: includes/settings/page.php:289
+msgid ""
+"When this is off, saving does not write custom breakpoint CSS files to the "
+"uploads folder."
+msgstr ""
+"Ist diese Option deaktiviert, werden beim Speichern keine "
+"benutzerdefinierten Breakpoint-CSS-Dateien in den Uploads-Ordner geschrieben."
+
+#: includes/settings/page.php:261
+msgid ""
+"When this option is enabled, the device preview selector is restored when "
+"editing patterns and template parts in the Site Editor."
+msgstr ""
+"Wenn diese Option aktiviert ist, wird die Gerätevorschau-Auswahl beim "
+"Bearbeiten von Vorlagen und Template-Teilen im Site-Editor wiederhergestellt."
+
+#: includes/admin-components-i18n.php:155
+msgid "Wide"
+msgstr "Breit"
+
+#: includes/admin-components-i18n.php:156
+msgid "Width"
+msgstr "Breite"
+
+#: includes/admin-components-i18n.php:157
+msgid "Wrap"
+msgstr "Umbruch"
+
+#: includes/admin-components-i18n.php:158
+msgid "Wrap reverse"
+msgstr "Umbruch umkehren"
+
+#: includes/admin-components-i18n.php:253
+msgid "Z-Index"
+msgstr "Z-Index"
+
+#: includes/admin-components-i18n.php:211
+msgid "Zoom-In"
+msgstr "Heranzoomen"
+
+#: includes/admin-components-i18n.php:212
+msgid "Zoom-Out"
+msgstr "Herauszoomen"
+
+#: includes/admin-components-i18n.php:247
+msgid "— Select overlay —"
+msgstr "— Overlay auswählen —"

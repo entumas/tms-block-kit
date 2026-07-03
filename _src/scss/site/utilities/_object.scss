@@ -1,0 +1,27 @@
+// --------------------------------------------------
+//	Site: Utilities: Object
+// --------------------------------------------------
+
+
+.object {
+
+	&-fit {
+		&-cover { object-fit: cover; }
+		&-contain { object-fit: contain; }
+		&-fill { object-fit: fill; }
+		&-none { object-fit: none; }
+		&-scale-down { object-fit: scale-down; }
+	}
+
+	&-position {
+		&-top { object-position: top; }
+		&-bottom { object-position: bottom; }
+		&-left { object-position: left; }
+		&-right { object-position: right; }
+		&-center { object-position: center; }
+		&-top-left { object-position: top left; }
+		&-top-right { object-position: top right; }
+		&-bottom-left { object-position: bottom left; }
+		&-bottom-right { object-position: bottom right; }
+	}
+}

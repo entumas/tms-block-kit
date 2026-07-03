@@ -1,0 +1,23 @@
+// --------------------------------------------------
+//	Site: Features: Animation
+// --------------------------------------------------
+
+
+.tbkkt-animation {
+	will-change: opacity, transform;
+
+	@media (prefers-reduced-motion: reduce) {
+		opacity: 1 !important;
+		transform: none !important;
+		animation: none !important;
+	}
+
+	&.is-pending {
+		opacity: 0;
+	}
+
+	&.is-active {
+		opacity: 1;
+		animation-fill-mode: both;
+	}
+}

@@ -1,0 +1,113 @@
+// --------------------------------------------------
+//	Admin: Controls: Range number unit
+// --------------------------------------------------
+
+
+.tbkkt-control-range-number-unit {
+	display: block;
+	margin-bottom: 12px;
+
+
+	&-row {
+		display: flex;
+		flex-direction: row;
+		align-items: center;
+		gap: 16px;
+		width: 100%;
+		min-width: 0;
+	}
+
+
+	&-value {
+		box-sizing: border-box;
+		flex: 0 0 120px;
+		display: flex;
+		align-items: stretch;
+		gap: 0;
+		overflow: hidden;
+		width: 120px;
+		margin: 0;
+		padding: 0;
+		height: 40px;
+		border: 1px solid tms-color-var('gray-300');
+		border-radius: 2px;
+		background-color: tms-color-var('white');
+	}
+
+
+	&-number {
+		box-sizing: border-box;
+		flex: 0 0 88px;
+		margin: 0;
+		padding: 0 4px 0 12px;
+		width: 88px;
+		min-width: 88px;
+		height: 100%;
+		font-size: 13px;
+		line-height: 1.4;
+		border: 0;
+		border-radius: 0;
+		outline: 0;
+		color: tms-color-var('foreground');
+		background: transparent;
+		box-shadow: none !important;
+	}
+
+
+	&-unit {
+		box-sizing: border-box;
+		flex: 0 0 32px;
+		margin: 0;
+		padding: 4px 12px 4px 4px;
+		width: 32px;
+		min-width: 32px;
+		height: 100%;
+		font-size: 13px;
+		text-align: center;
+		line-height: 1.2;
+		border: 0;
+		border-radius: 0;
+		color: tms-color-var('accent');
+		background: transparent !important;
+		box-shadow: none !important;
+		cursor: pointer;
+		appearance: none;
+	}
+
+
+	&-slider {
+		flex: 1 1 auto;
+		min-width: 0;
+
+		.components-base-control {
+			margin-bottom: 0 !important;
+
+			&__field {
+				margin-bottom: 0 !important;
+			}
+		}
+
+		.components-range-control {
+			margin-bottom: 0 !important;
+		}
+	}
+
+
+	&-no-unit {
+
+		.tbkkt-control-range-number-unit-value {
+			flex: 0 0 120px;
+			width: 120px;
+		}
+
+		.tbkkt-control-range-number-unit-number {
+			flex: 1 1 0;
+			flex-basis: 0;
+			padding-left: 12px;
+			padding-right: 12px;
+			width: 100%;
+			max-width: none;
+			min-width: 0;
+		}
+	}
+}

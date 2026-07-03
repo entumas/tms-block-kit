@@ -1,0 +1,129 @@
+// --------------------------------------------------
+//	Admin: UI: Button group
+// --------------------------------------------------
+
+
+.components-toggle-group-control.tbkkt-button-group {
+	display: flex;
+	flex-wrap: nowrap;
+	margin-top: -8px;
+	width: 100%;
+
+
+	.components-toggle-group-control-option-base {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		text-align: center;
+		min-width: 0;
+	}
+
+
+	// Text ========================================
+
+	&.tbkkt-button-group-text {
+		gap: 8px;
+		overflow: visible;
+		width: 100%;
+
+
+		.components-toggle-group-control-option-base {
+			flex: 1 1 0;
+			display: flex !important;
+			align-items: center !important;
+			justify-content: center !important;
+			padding-inline: 10px !important;
+			min-width: 0;
+			min-height: 40px;
+			text-align: center;
+			border: 1px solid tms-color-var('disabled') !important;
+			border-radius: 0 !important;
+			box-shadow: none !important;
+
+			&[aria-checked='false'] {
+				color: tms-color-var('foreground') !important;
+				background-color: tms-color-var('white') !important;
+			}
+
+			&[aria-checked='true'] {
+				border-color: tms-color-var('foreground') !important;
+				color: tms-color-var('white') !important;
+				background-color: tms-color-var('foreground') !important;
+			}
+		}
+	}
+
+
+	&.tbkkt-button-group-text.tbkkt-button-group-text-framed {
+		box-sizing: border-box;
+		border: 1px solid tms-color-var('disabled');
+		border-radius: 2px;
+	}
+
+
+	// Icon ========================================
+
+	&.tbkkt-button-group-icons {
+		overflow: hidden;
+		align-items: stretch;
+		gap: 0;
+		width: 100%;
+		max-width: 100%;
+		border-radius: 2px;
+		border: 1px solid tms-color-var('disabled');
+
+
+		.components-toggle-group-control-option-base {
+			flex: 0 0 auto;
+			display: flex !important;
+			justify-content: center !important;
+			align-items: center !important;
+			padding: 0 !important;
+			height: 36px;
+			min-width: 36px;
+			aspect-ratio: 1 / 1;
+			border: 0 !important;
+			border-radius: 0 !important;
+			box-shadow: none !important;
+
+			&[aria-checked='false'] {
+				color: tms-color-var('foreground');
+				background: transparent !important;
+			}
+
+			&[aria-checked='true'] {
+				background-color: tms-color-var('foreground') !important;
+				color: tms-color-var('white');
+			}
+		}
+
+
+		&.tbkkt-button-group-choice-icon.tbkkt-button-group-choice-icon-flip-vertical {
+			transform: scaleY(-1);
+		}
+	}
+
+
+	&.tbkkt-button-group-icons.tbkkt-button-group-icons-axis-rotate-90 {
+
+		.tbkkt-button-group-choice-icon {
+			transform: rotate(90deg);
+
+			&.tbkkt-button-group-choice-icon-baseline-ccw {
+				transform: rotate(-90deg);
+			}
+		}
+	}
+
+
+	&.tbkkt-button-group-no-selection {
+
+		&::before {
+			background: transparent !important;
+		}
+
+		.components-toggle-group-control__backdrop {
+			background: transparent !important;
+		}
+	}
+}

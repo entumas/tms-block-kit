@@ -1,0 +1,25 @@
+// --------------------------------------------------
+//	Admin: UI: Panel UI
+// --------------------------------------------------
+
+
+// Heading ========================================
+
+.tbkkt-panel-container-heading-row {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	margin-top: 4px;
+
+
+	.tbkkt-control-label {
+		margin-bottom: 4px;
+	}
+}
+
+
+// Select ========================================
+
+select {
+	box-sizing: border-box;
+}

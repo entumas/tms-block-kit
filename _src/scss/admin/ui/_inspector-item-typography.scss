@@ -1,0 +1,57 @@
+// --------------------------------------------------
+//	Admin: UI: Inspector item typography
+// --------------------------------------------------
+
+
+// Title & label ========================================
+
+.tbkkt-inspector-item {
+
+
+	&-title {
+		font-size: 11px;
+		font-weight: 500;
+		text-transform: uppercase;
+		line-height: 1.4;
+		letter-spacing: .04em;
+	}
+
+
+	&-label {
+		font-size: 12px;
+		font-weight: 400;
+		line-height: 1.4;
+		color: tms-color-var('gray-800');
+	}
+}
+
+
+// Responsive
+.tbkkt-panel-responsive {
+
+	.tbkkt-inspector-item-title-device,
+	.tbkkt-inspector-item-label-device {
+		padding-left: 24px;
+		background-size: 18px !important;
+		background-position: left center;
+		@include bg-icon( $icon--device-desktop--color-accent );
+	}
+
+	&.is-device-tablet .tbkkt-inspector-item-title-device,
+	&.is-device-tablet .tbkkt-inspector-item-label-device {
+		@include bg-icon( $icon--device-tablet--color-accent );
+	}
+
+	&.is-device-mobile .tbkkt-inspector-item-title-device,
+	&.is-device-mobile .tbkkt-inspector-item-label-device {
+		@include bg-icon( $icon--device-mobile--color-accent );
+	}
+}
+
+
+// Help ========================================
+
+.tbkkt-inspector-help {
+	font-size: 12px;
+	color: tms-color-var('gray-700');
+}

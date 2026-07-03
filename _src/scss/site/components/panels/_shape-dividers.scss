@@ -1,0 +1,63 @@
+// --------------------------------------------------
+//	Site: Components: Panels: Shape dividers
+// --------------------------------------------------
+
+
+@mixin shape-divider-shell {
+	position: absolute;
+	left: 0;
+	z-index: 1;
+	line-height: 0;
+	pointer-events: none;
+
+	&[style*="--tbkkt--shape-dividers--width:"] {
+		width: var(--tbkkt--shape-dividers--width, 100%);
+	}
+
+	&[style*="--tbkkt--shape-dividers--height:"] {
+		height: var(--tbkkt--shape-dividers--height, auto);
+	}
+}
+
+
+.tbkkt-shape-divider {
+
+
+	&-top {
+		@include shape-divider-shell;
+		bottom: 100%;
+		margin-bottom: -1px;
+		transform: scale(1, 1);
+
+		&.is-flip { transform: scale(-1, 1); }
+
+		&.is-invert { transform: scale(1, -1); }
+
+		&.is-flip.is-invert { transform: scale(-1, -1); }
+	}
+
+
+	&-bottom {
+		@include shape-divider-shell;
+		top: 100%;
+		margin-top: -1px;
+		transform: scale(1, -1);
+
+		&.is-flip { transform: scale(-1, -1); }
+
+		&.is-invert { transform: scale(1, 1); }
+
+		&.is-flip.is-invert { transform: scale(-1, 1); }
+	}
+
+
+	&-top,
+	&-bottom {
+
+		svg {
+			display: block;
+			width: 100%;
+			height: auto;
+		}
+	}
+}

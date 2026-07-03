@@ -1,0 +1,60 @@
+// --------------------------------------------------
+//	Admin: Panels: Responsive spacing
+// --------------------------------------------------
+
+
+.tbkkt-panel-responsive-spacing-side-row {
+	display: flex;
+	flex-wrap: nowrap;
+	align-items: center;
+	gap: 8px;
+
+
+	&-main {
+		flex: 1 1 0;
+		min-width: 0;
+	}
+
+
+	.components-range-control,
+	.tbkkt-panel-responsive-spacing-unit {
+		flex: 1 1 auto;
+		min-width: 0;
+	}
+
+
+	.tbkkt-panel-responsive-spacing-custom-value-button {
+		flex: 0 0 auto;
+		width: auto;
+		max-width: none;
+		margin-bottom: 0 !important;
+		color: tms-color-var('foreground') !important;
+
+		&:hover:not( :disabled ),
+		&:focus-visible:not( :disabled ) {
+			color: tms-color-var('accent') !important;
+		}
+
+
+		svg path {
+			fill: currentColor;
+		}
+	}
+}
+
+
+// Range
+.tbkkt-panel-responsive-spacing-margin,
+.tbkkt-panel-responsive-spacing-padding {
+
+	.components-range-control {
+
+		&__root {
+			min-height: 40px;
+		}
+
+		&__wrapper {
+			margin-bottom: 0;
+		}
+	}
+}

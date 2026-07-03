@@ -1,0 +1,69 @@
+// --------------------------------------------------
+//	Block: Container: Editor.css
+// --------------------------------------------------
+
+$file-context: 'admin';
+
+
+// Init ========================================
+
+@import "../../scss/tools/functions";
+@import "../../scss/settings/colors";
+@import "../../scss/settings/constants";
+@import "../../scss/settings/variables";
+@import "../../scss/settings/media-queries";
+// @import "../../scss/settings/bg-icons";
+@import "../../scss/tools/mixins";
+
+
+// Utilities ========================================
+
+@import '../../scss/site/utilities/background';
+@import '../../scss/site/utilities/display';
+@import '../../scss/site/utilities/object';
+@import '../../scss/site/utilities/opacity';
+
+
+// Components ========================================
+
+@import '../../scss/site/components/items/block-gap';
+@import '../../scss/site/components/items/min-height';
+
+@import '../../scss/site/components/panels/appearance';
+@import '../../scss/site/components/panels/background';
+@import '../../scss/site/components/panels/container';
+@import '../../scss/site/components/panels/hover-color';
+@import '../../scss/site/components/panels/layout';
+@import '../../scss/site/components/panels/shape-dividers';
+
+
+// Inspector ========================================
+
+@import '../../scss/admin/controls/picker-modal';
+@import '../../scss/admin/controls/visual-option-dropdown';
+
+@at-root #{$selector--editor--components} {
+
+	// UI
+	@import '../../scss/admin/ui/button-group';
+	@import '../../scss/admin/ui/panel-ui';
+
+	// Controls
+	@import '../../scss/admin/controls/color';
+	@import '../../scss/admin/controls/media';
+
+	// Items
+	@import '../../scss/admin/items/block-gap';
+
+	// Panels
+	@import '../../scss/admin/panels/background';
+	@import '../../scss/admin/panels/shape-dividers';
+}
+
+
+// Canvas ========================================
+
+@at-root #{$selector--editor--content} {
+	@import '../../scss/blocks/container';
+}
+@import '../../scss/admin/blocks/container';

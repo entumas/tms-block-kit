@@ -1,0 +1,79 @@
+// --------------------------------------------------
+//	Settings: Constants
+// --------------------------------------------------
+
+
+// 1. Selectors
+// 2. Fonts
+
+
+// Selectors ========================================
+
+$selector--root					: ':root';
+$selector--editor--interface	: '.interface-interface-skeleton__body';
+$selector--editor--components	: '.components-panel';
+$selector--editor--content		: '.is-root-container';
+
+
+// Presets ========================================
+
+$wp-preset--font				: 'small', 'medium', 'large', 'x-large', 'xx-large';
+$wp-preset--spacing				: '20', '30', '40', '50', '60', '70', '80';
+$wp-preset--spacing--semantic	: 'small', 'medium', 'large', 'x-large', 'xx-large';
+$wp-preset--spacing--all		: join( $wp-preset--spacing, $wp-preset--spacing--semantic, comma );
+
+
+// Features supported blocks ========================================
+
+// $supported-blocks--feature-responsive-font-size: (
+// 	'p',
+// 	'.wp-block-paragraph',
+// 	'.wp-block-heading',
+// 	'.wp-block-list',
+// 	'.wp-block-list-item',
+// 	'.wp-block-quote',
+// 	'.wp-block-pullquote',
+// 	'.wp-block-code',
+// 	'.wp-block-preformatted',
+// 	'.wp-block-verse',
+// 	'.wp-block-table',
+// 	'.wp-block-details',
+// 	'.wp-block-tbkkt-container',
+// 	'.wp-block-button',
+// 	'.wp-block-buttons',
+// 	'.wp-block-navigation',
+// 	'.wp-block-navigation-link',
+// 	'.wp-block-navigation-submenu',
+// );
+// $supported-blocks--feature-responsive-margin: (
+// 	'.wp-block-tbkkt-container',
+// 	'.wp-block-tbkkt-icon',
+// 	'p',
+// 	'.wp-block-paragraph',
+// 	'.wp-block-heading',
+// 	'.wp-block-list',
+// 	'.wp-block-list-item',
+// 	'.wp-block-quote',
+// 	'.wp-block-pullquote',
+// 	'.wp-block-code',
+// 	'.wp-block-preformatted',
+// 	'.wp-block-verse',
+// 	'.wp-block-table',
+// 	'.wp-block-details',
+// );
+// $supported-blocks--feature-responsive-padding: (
+// 	'.wp-block-tbkkt-container',
+// 	'.wp-block-tbkkt-icon',
+// 	'p',
+// 	'.wp-block-paragraph',
+// 	'.wp-block-heading',
+// 	'.wp-block-list',
+// 	'.wp-block-list-item',
+// 	'.wp-block-quote',
+// 	'.wp-block-pullquote',
+// 	'.wp-block-code',
+// 	'.wp-block-preformatted',
+// 	'.wp-block-verse',
+// 	'.wp-block-table',
+// 	'.wp-block-details',
+// );

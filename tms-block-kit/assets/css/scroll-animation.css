@@ -1,0 +1,1 @@
+.tbkkt-animation{will-change:opacity,transform}@media (prefers-reduced-motion:reduce){.tbkkt-animation{opacity:1!important;-webkit-transform:none!important;transform:none!important;-webkit-animation:none!important;animation:none!important}}.tbkkt-animation.is-pending{opacity:0}.tbkkt-animation.is-active{opacity:1;-webkit-animation-fill-mode:both;animation-fill-mode:both}

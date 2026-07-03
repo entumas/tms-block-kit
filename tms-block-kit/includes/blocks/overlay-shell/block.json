@@ -1,0 +1,210 @@
+{
+	"apiVersion": 3,
+	"name": "tbkkt/overlay-shell",
+	"title": "Overlay shell",
+	"description": "Root wrapper for a floating overlay resource with backdrop and panel.",
+	"category": "tms-blocks",
+	"keywords": [ "overlay", "modal", "offcanvas", "shell" ],
+	"version": "1.0.0",
+	"textdomain": "tms-block-kit",
+	"attributes": {
+		"backgroundType": {
+			"type": "string",
+			"default": "image"
+		},
+		"backgroundImageId": {
+			"type": "number"
+		},
+		"backgroundImageUrl": {
+			"type": "string",
+			"default": ""
+		},
+		"backgroundVideoId": {
+			"type": "number"
+		},
+		"backgroundVideoUrl": {
+			"type": "string",
+			"default": ""
+		},
+		"backgroundVideoPosterId": {
+			"type": "number"
+		},
+		"backgroundVideoPosterUrl": {
+			"type": "string",
+			"default": ""
+		},
+		"backgroundOverlayColorSlug": {
+			"type": "string",
+			"default": ""
+		},
+		"backgroundOverlayOpacity": {
+			"type": "number"
+		},
+		"backgroundImageObjectFit": {
+			"type": "string",
+			"default": ""
+		},
+		"backgroundImageObjectPosition": {
+			"type": "string",
+			"default": ""
+		},
+		"backgroundImageLayer": {
+			"type": "boolean",
+			"default": false
+		},
+		"backgroundImageLayerRepeat": {
+			"type": "string",
+			"default": ""
+		},
+		"backgroundImageLayerPosition": {
+			"type": "string",
+			"default": ""
+		},
+		"backgroundImageLayerSize": {
+			"type": "string",
+			"default": ""
+		},
+		"backgroundImageLayerSizeCustom": {
+			"type": "string",
+			"default": ""
+		},
+		"tbkktAnimationOverlayOpenType": {
+			"type": "string",
+			"default": ""
+		},
+		"tbkktAnimationOverlayOpenDirection": {
+			"type": "string",
+			"default": "normal"
+		},
+		"tbkktAnimationOverlayOpenDuration": {
+			"type": "number",
+			"default": 400
+		},
+		"tbkktAnimationOverlayOpenDelay": {
+			"type": "number",
+			"default": 0
+		},
+		"tbkktAnimationOverlayOpenEasing": {
+			"type": "string",
+			"default": "ease"
+		},
+		"tbkktAnimationOverlayOpenDistance": {
+			"type": "number",
+			"default": 200
+		},
+		"tbkktAnimationOverlayOpenDistanceUnit": {
+			"type": "string",
+			"default": "px"
+		},
+		"tbkktAnimationOverlayOpenFlipReverse": {
+			"type": "boolean",
+			"default": false
+		},
+		"tbkktAnimationOverlayCloseType": {
+			"type": "string",
+			"default": ""
+		},
+		"tbkktAnimationOverlayCloseDirection": {
+			"type": "string",
+			"default": "normal"
+		},
+		"tbkktAnimationOverlayCloseDuration": {
+			"type": "number",
+			"default": 400
+		},
+		"tbkktAnimationOverlayCloseDelay": {
+			"type": "number",
+			"default": 0
+		},
+		"tbkktAnimationOverlayCloseEasing": {
+			"type": "string",
+			"default": "ease"
+		},
+		"tbkktAnimationOverlayCloseDistance": {
+			"type": "number",
+			"default": 200
+		},
+		"tbkktAnimationOverlayCloseDistanceUnit": {
+			"type": "string",
+			"default": "px"
+		},
+		"tbkktAnimationOverlayCloseFlipReverse": {
+			"type": "boolean",
+			"default": false
+		},
+		"layoutMode": {
+			"type": "string",
+			"default": "flex"
+		},
+		"flexDirection": {
+			"type": "string",
+			"default": "row"
+		},
+		"flexDirectionTablet": {
+			"type": "string",
+			"default": ""
+		},
+		"flexDirectionMobile": {
+			"type": "string",
+			"default": ""
+		},
+		"flexWrap": {
+			"type": "string",
+			"default": "nowrap"
+		},
+		"flexWrapTablet": {
+			"type": "string",
+			"default": ""
+		},
+		"flexWrapMobile": {
+			"type": "string",
+			"default": ""
+		},
+		"flexJustify": {
+			"type": "string",
+			"default": "center"
+		},
+		"flexJustifyTablet": {
+			"type": "string",
+			"default": ""
+		},
+		"flexJustifyMobile": {
+			"type": "string",
+			"default": ""
+		},
+		"flexAlign": {
+			"type": "string",
+			"default": "center"
+		},
+		"flexAlignTablet": {
+			"type": "string",
+			"default": ""
+		},
+		"flexAlignMobile": {
+			"type": "string",
+			"default": ""
+		},
+		"childrenWidthMode": {
+			"type": "string",
+			"default": "equal"
+		},
+		"childrenWidthModeTablet": {
+			"type": "string",
+			"default": ""
+		},
+		"childrenWidthModeMobile": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"customClassName": true,
+		"inserter": false,
+		"reusable": false,
+		"lock": false
+	},
+	"usesContext": [ "postId" ],
+	"editorScript": "tbkkt-overlay-shell-editor",
+	"render": "file:./render.php"
+}

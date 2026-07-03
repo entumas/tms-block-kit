@@ -1,0 +1,95 @@
+// --------------------------------------------------
+//	Admin: Items: Block Gap
+// --------------------------------------------------
+
+
+// Title row with link toggle inline
+.tbkkt-block-gap-item-header {
+	display: flex;
+	flex-wrap: nowrap;
+	justify-content: space-between;
+	align-items: center;
+	margin-block-end: 4px;
+
+
+	.tbkkt-inspector-item-title {
+		margin: 0;
+		flex: 1 1 auto;
+		min-width: 0;
+	}
+}
+
+
+// Linked mode: slider (or custom control) + gear button on same row
+.tbkkt-block-gap-item-linked-row {
+	display: flex;
+	flex-wrap: nowrap;
+	align-items: center;
+	gap: 8px;
+
+
+	.tbkkt-block-gap-item-linked-main {
+		flex: 1 1 auto;
+		min-width: 0;
+	}
+}
+
+
+// Axes mode: both axis rows stacked
+.tbkkt-block-gap-item-axes-controls {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+}
+
+
+// Each axis row: icon + slider/control + gear button
+.tbkkt-block-gap-item-axis-row {
+	display: flex;
+	flex-wrap: nowrap;
+	align-items: center;
+	gap: 8px;
+}
+
+
+.tbkkt-block-gap-item-range-unit {
+	margin-bottom: 0 !important;
+}
+
+
+.tbkkt-block-gap-item-axis-main {
+	flex: 1 1 auto;
+	min-width: 0;
+
+	.tbkkt-block-gap-item-range-unit {
+
+		.tbkkt-control-range-number-unit-value {
+			flex: 0 0 82.5px !important;
+			width: 82.5px !important;
+		}
+
+		.tbkkt-control-range-number-unit-number {
+			flex: 0 0 50.5px !important;
+			width: 50.5px !important;
+			min-width: 50.5px !important;
+		}
+	}
+}
+
+
+// Custom / settings toggle (gear icon): beside the slider
+.tbkkt-block-gap-item-custom-toggle {
+	flex: 0 0 auto;
+	color: tms-color-var( 'foreground' ) !important;
+
+	&.is-active,
+	&:hover:not( :disabled ),
+	&:focus-visible:not( :disabled ) {
+		color: tms-color-var( 'accent' ) !important;
+	}
+
+
+	svg path {
+		fill: currentColor !important;
+	}
+}

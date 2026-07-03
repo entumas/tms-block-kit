@@ -1,0 +1,38 @@
+// --------------------------------------------------
+//	Editor-responsive-spacing.css
+// --------------------------------------------------
+
+$file-context: 'admin';
+
+
+// Style ========================================
+
+@import "tools/functions";
+@import "settings/colors";
+@import "settings/constants";
+@import "settings/variables";
+@import "settings/media-queries";
+@import "settings/bg-icons";
+@import "tools/mixins";
+
+
+// Native extensions ========================================
+
+@import 'site/native-extensions/responsive-spacing';
+
+
+// Editor ========================================
+
+@at-root #{$selector--editor--components} {
+
+	// UI
+	@import 'admin/ui/inspector-icon-markers';
+
+	// Controls
+	@import 'admin/controls/axes-link-toggle';
+	@import 'admin/controls/reset-control-link';
+	@import 'admin/controls/reset-control-minus';
+
+	// Panels
+	@import 'admin/panels/responsive-spacing';
+}

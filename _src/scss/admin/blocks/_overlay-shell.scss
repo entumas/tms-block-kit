@@ -1,0 +1,10 @@
+// --------------------------------------------------
+//	Admin blocks: Overlay shell
+// --------------------------------------------------
+
+
+.editor-visual-editor__post-title-wrapper,
+.edit-post-visual-editor__post-title-wrapper {
+	position: relative;
+	z-index: 999999;
+}

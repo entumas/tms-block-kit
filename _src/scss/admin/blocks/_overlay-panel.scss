@@ -1,0 +1,34 @@
+// --------------------------------------------------
+//	Admin blocks: Overlay panel
+// --------------------------------------------------
+
+
+.block-editor-block-list__block .wp-block-tbkkt-overlay-panel .tbkkt-container-inner {
+	min-height: 48px;
+}
+
+.wp-block-tbkkt-overlay-panel .tbkkt-container-inner > .block-list-appender {
+	margin: 0;
+}
+
+.wp-block-tbkkt-overlay-panel {
+	min-height: 40px;
+
+	> .tbkkt-overlay-panel-toggle-branch {
+		position: relative;
+		z-index: 2;
+	}
+
+	> .tbkkt-container-inner {
+		margin-inline: auto;
+
+		&:empty {
+			min-height: 40px;
+			border: 1px dashed;
+		}
+
+		.block-list-appender {
+			width: 100%;
+		}
+	}
+}

@@ -1,0 +1,25 @@
+// --------------------------------------------------
+//	Admin: Controls: Axes link toggle
+// --------------------------------------------------
+
+
+.tbkkt-control-axes-link-toggle {
+	flex: 0 0 auto;
+	padding: 0 !important;
+	width: 28px;
+	min-width: 28px;
+	height: 28px;
+	border: 0 !important;
+	color: tms-color-var( 'foreground' ) !important;
+	background: transparent !important;
+
+	&:hover:not( :disabled ),
+	&:focus-visible:not( :disabled ) {
+		color: tms-color-var( 'accent' ) !important;
+	}
+
+
+	svg path {
+		fill: currentColor !important;
+	}
+}

@@ -1,0 +1,19 @@
+// --------------------------------------------------
+//	Site: Components: Panels: Hover color
+// --------------------------------------------------
+
+
+.tbkkt-has-text-color-hover[style*="--tbkkt--hover-color--text-color:"] {
+	&:hover,
+	&:focus-within {
+		color: var(--tbkkt--hover-color--text-color) !important;
+	}
+}
+
+
+.tbkkt-has-background-hover[style*="--tbkkt--hover-color--background-color:"] {
+	&:hover,
+	&:focus-within {
+		background-color: var(--tbkkt--hover-color--background-color) !important;
+	}
+}

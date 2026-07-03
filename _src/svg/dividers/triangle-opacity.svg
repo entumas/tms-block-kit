@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 100" preserveAspectRatio="none">
+	<path d="M0,0l500,60l500,-60l0,100l-1000,0l0,-100Z" opacity="0.25" fill="currentColor"/>
+	<path d="M0,25l500,35l500,-35l0,75l-1000,0l0,-75Z" opacity="0.25" fill="currentColor"/>
+	<path d="M0,50l500,10l500,-10l0,50l-1000,0l0,-50Z" opacity="0.25" fill="currentColor"/>
+	<path d="M0,100l500,-40l500,40l-1000,0Z" fill="currentColor"/>
+</svg>

@@ -1,0 +1,32 @@
+// --------------------------------------------------
+//	Admin: Blocks: Icon
+// --------------------------------------------------
+
+
+.tbkkt-icon {
+
+	&.is-editor {
+		.tbkkt-icon-link {
+			cursor: grab;
+		}
+	}
+
+	&-editor-vector {
+		display: block;
+		width: 1em;
+		height: 1em;
+		max-width: 100%;
+
+		svg {
+			display: block;
+			width: 1em;
+			height: 1em;
+			max-width: 100%;
+		}
+
+		&-placeholder {
+			font-size: 12px;
+			color: tms-color-var('gray-700');
+		}
+	}
+}

@@ -1,0 +1,27 @@
+// --------------------------------------------------
+//	Site: Components: Items: Min height
+// --------------------------------------------------
+
+
+.tbkkt-has-min-height {
+
+	&[style*="--tbkkt--min-height:"] {
+		min-height: var(--tbkkt--min-height) !important;
+	}
+
+	// Tablet
+	&-tablet[style*="--tbkkt--min-height--tablet:"] {
+		@media #{$mq-tablet-and-down} {
+			--tbkkt--min-height: var(--tbkkt--min-height--tablet, var(--tbkkt--min-height)) !important;
+			min-height: var(--tbkkt--min-height) !important;
+		}
+	}
+
+	// Mobile
+	&-mobile[style*="--tbkkt--min-height--mobile:"] {
+		@media #{$mq-mobile-only} {
+			--tbkkt--min-height: var(--tbkkt--min-height--mobile, var(--tbkkt--min-height--tablet, var(--tbkkt--min-height))) !important;
+			min-height: var(--tbkkt--min-height) !important;
+		}
+	}
+}

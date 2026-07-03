@@ -1,0 +1,17 @@
+// --------------------------------------------------
+//	Site: Utilities: Opacity
+// --------------------------------------------------
+
+
+@for $i from 0 through 20 {
+	$percent: $i * 5;
+	$suffix: if(
+		$percent == 0,
+		"0",
+		if( $percent < 10, "0#{$percent}", "#{$percent}" )
+	);
+
+	.tbkkt-opacity-#{$suffix} {
+		opacity: $percent / 100 !important;
+	}
+}

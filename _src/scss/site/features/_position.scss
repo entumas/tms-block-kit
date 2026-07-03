@@ -1,0 +1,155 @@
+// --------------------------------------------------
+//	Site: Features: Position
+// --------------------------------------------------
+
+
+// Position ========================================
+
+.tbkkt-position {
+
+	&-absolute { position: absolute !important; }
+	&-fixed { position: fixed !important; }
+	&-relative { position: relative !important; }
+	&-static { position: static !important; }
+	&-sticky { position: sticky !important; }
+
+	@media #{$mq-tablet-and-down} {
+		&-absolute-tablet { position: absolute !important; }
+		&-fixed-tablet { position: fixed !important; }
+		&-relative-tablet { position: relative !important; }
+		&-static-tablet { position: static !important; }
+		&-sticky-tablet { position: sticky !important; }
+	}
+
+	@media #{$mq-mobile-only} {
+		&-absolute-mobile { position: absolute !important; }
+		&-fixed-mobile { position: fixed !important; }
+		&-relative-mobile { position: relative !important; }
+		&-static-mobile { position: static !important; }
+		&-sticky-mobile { position: sticky !important; }
+	}
+}
+
+
+// Z-index ========================================
+
+.tbkkt-has-z-index {
+
+	&[style*="--tbkkt--position--z-index:"] {
+		z-index: var(--tbkkt--position--z-index) !important;
+	}
+
+	// Tablet
+	&-tablet[style*="--tbkkt--position--z-index--tablet:"] {
+		@media #{$mq-tablet-and-down} {
+			z-index: var(--tbkkt--position--z-index--tablet) !important;
+		}
+	}
+
+	// Mobile
+	&-mobile[style*="--tbkkt--position--z-index--mobile:"] {
+		@media #{$mq-mobile-only} {
+			z-index: var(--tbkkt--position--z-index--mobile) !important;
+		}
+	}
+}
+
+
+// Overflow ========================================
+
+.tbkkt-overflow {
+
+	&-auto { overflow: auto !important; }
+	&-clip { overflow: clip !important; }
+	&-hidden { overflow: hidden !important; }
+	&-scroll { overflow: scroll !important; }
+	&-visible { overflow: visible !important; }
+
+	&-x {
+		&-auto { overflow-x: auto !important; }
+		&-clip { overflow-x: clip !important; }
+		&-hidden { overflow-x: hidden !important; }
+		&-scroll { overflow-x: scroll !important; }
+		&-visible { overflow-x: visible !important; }
+	}
+
+	&-y {
+		&-auto { overflow-y: auto !important; }
+		&-clip { overflow-y: clip !important; }
+		&-hidden { overflow-y: hidden !important; }
+		&-scroll { overflow-y: scroll !important; }
+		&-visible { overflow-y: visible !important; }
+	}
+}
+
+
+// Inset ========================================
+
+.tbkkt-has-inset {
+
+	&[style*="--tbkkt--position--top:"] {
+		top: var(--tbkkt--position--top) !important;
+	}
+
+	&[style*="--tbkkt--position--right:"] {
+		right: var(--tbkkt--position--right) !important;
+	}
+
+	&[style*="--tbkkt--position--bottom:"] {
+		bottom: var(--tbkkt--position--bottom) !important;
+	}
+
+	&[style*="--tbkkt--position--left:"] {
+		left: var(--tbkkt--position--left) !important;
+	}
+
+	// Tablet
+	&-tablet[style*="--tbkkt--position--top--tablet:"] {
+		@media #{$mq-tablet-and-down} {
+			top: var(--tbkkt--position--top--tablet) !important;
+		}
+	}
+
+	&-tablet[style*="--tbkkt--position--right--tablet:"] {
+		@media #{$mq-tablet-and-down} {
+			right: var(--tbkkt--position--right--tablet) !important;
+		}
+	}
+
+	&-tablet[style*="--tbkkt--position--bottom--tablet:"] {
+		@media #{$mq-tablet-and-down} {
+			bottom: var(--tbkkt--position--bottom--tablet) !important;
+		}
+	}
+
+	&-tablet[style*="--tbkkt--position--left--tablet:"] {
+		@media #{$mq-tablet-and-down} {
+			left: var(--tbkkt--position--left--tablet) !important;
+		}
+	}
+
+	// Mobile
+	&-mobile[style*="--tbkkt--position--top--mobile:"] {
+		@media #{$mq-mobile-only} {
+			top: var(--tbkkt--position--top--mobile) !important;
+		}
+	}
+
+	&-mobile[style*="--tbkkt--position--right--mobile:"] {
+		@media #{$mq-mobile-only} {
+			right: var(--tbkkt--position--right--mobile) !important;
+		}
+	}
+
+	&-mobile[style*="--tbkkt--position--bottom--mobile:"] {
+		@media #{$mq-mobile-only} {
+			bottom: var(--tbkkt--position--bottom--mobile) !important;
+		}
+	}
+
+	&-mobile[style*="--tbkkt--position--left--mobile:"] {
+		@media #{$mq-mobile-only} {
+			left: var(--tbkkt--position--left--mobile) !important;
+		}
+	}
+}

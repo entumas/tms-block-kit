@@ -1,0 +1,17 @@
+// --------------------------------------------------
+//	Blocks: Overlay toggle
+// --------------------------------------------------
+
+
+.tbkkt-overlay-toggle {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	overflow: hidden;
+	width: fit-content;
+	line-height: 0;
+	border: 0;
+	background: transparent;
+	pointer-events: auto;
+	cursor: pointer;
+}

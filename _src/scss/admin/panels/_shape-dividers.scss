@@ -1,0 +1,22 @@
+// --------------------------------------------------
+//	Admin: Panels: Shape dividers
+// --------------------------------------------------
+
+
+.tbkkt-panel-shape-dividers-placement {
+	> * + * {
+		margin-top: 10px;
+	}
+}
+
+
+.tbkkt-panel-shape-dividers-media.tbkkt-control-media-slot-filled {
+	.components-button.tbkkt-control-media-preview-btn {
+		background-color: tms-color-var('white') !important;
+	}
+
+	.tbkkt-control-media-visual-media {
+		object-fit: contain;
+		object-position: center;
+	}
+}

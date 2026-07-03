@@ -1,0 +1,45 @@
+// --------------------------------------------------
+//	Blocks: Overlay shell
+// --------------------------------------------------
+
+
+.tbkkt-overlay-shell {
+	position: fixed;
+	z-index: 99999;
+	inset: 0;
+	pointer-events: none;
+
+	&.is-overlay-closed {
+		> .tbkkt-overlay-backdrop,
+		.tbkkt-overlay-panel {
+			opacity: 0;
+			visibility: hidden;
+			pointer-events: none;
+		}
+	}
+
+	&.is-overlay-opening {}
+
+	&.is-overlay-open {
+		pointer-events: auto;
+	}
+
+	&.is-overlay-closing {}
+
+
+	.tbkkt-overlay-backdrop {
+		position: fixed;
+		z-index: 0;
+		inset: 0;
+		backdrop-filter: blur(.5rem);
+		pointer-events: auto;
+
+		.tbkkt-background-overlay {
+			background-color: black;
+		}
+	}
+
+	.tbkkt-container-inner {
+		height: 100%;
+	}
+}

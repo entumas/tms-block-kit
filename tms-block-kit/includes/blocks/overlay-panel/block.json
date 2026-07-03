@@ -1,0 +1,316 @@
+{
+	"apiVersion": 3,
+	"name": "tbkkt/overlay-panel",
+	"title": "Overlay panel",
+	"description": "Overlay content panel with layout controls and inner blocks.",
+	"category": "tms-blocks",
+	"keywords": [ "overlay", "panel", "offcanvas", "modal" ],
+	"version": "1.0.0",
+	"textdomain": "tms-block-kit",
+	"attributes": {
+		"tagName": {
+			"type": "string",
+			"default": "div"
+		},
+		"blockWidthMode": {
+			"type": "string",
+			"default": "none"
+		},
+		"blockWidthModeTablet": {
+			"type": "string",
+			"default": ""
+		},
+		"blockWidthModeMobile": {
+			"type": "string",
+			"default": ""
+		},
+		"blockCustomMaxWidth": {
+			"type": "string",
+			"default": ""
+		},
+		"blockCustomMaxWidthTablet": {
+			"type": "string",
+			"default": ""
+		},
+		"blockCustomMaxWidthMobile": {
+			"type": "string",
+			"default": ""
+		},
+		"contentWidthMode": {
+			"type": "string",
+			"default": "none"
+		},
+		"contentWidthModeTablet": {
+			"type": "string",
+			"default": ""
+		},
+		"contentWidthModeMobile": {
+			"type": "string",
+			"default": ""
+		},
+		"contentCustomMaxWidth": {
+			"type": "string",
+			"default": "1200px"
+		},
+		"contentCustomMaxWidthTablet": {
+			"type": "string",
+			"default": ""
+		},
+		"contentCustomMaxWidthMobile": {
+			"type": "string",
+			"default": ""
+		},
+		"minHeight": {
+			"type": "string",
+			"default": ""
+		},
+		"minHeightTablet": {
+			"type": "string",
+			"default": ""
+		},
+		"minHeightMobile": {
+			"type": "string",
+			"default": ""
+		},
+		"blockGap": {
+			"type": "string",
+			"default": ""
+		},
+		"blockGapTablet": {
+			"type": "string",
+			"default": ""
+		},
+		"blockGapMobile": {
+			"type": "string",
+			"default": ""
+		},
+		"blockGapRow": {
+			"type": "string",
+			"default": ""
+		},
+		"blockGapRowTablet": {
+			"type": "string",
+			"default": ""
+		},
+		"blockGapRowMobile": {
+			"type": "string",
+			"default": ""
+		},
+		"blockGapColumn": {
+			"type": "string",
+			"default": ""
+		},
+		"blockGapColumnTablet": {
+			"type": "string",
+			"default": ""
+		},
+		"blockGapColumnMobile": {
+			"type": "string",
+			"default": ""
+		},
+		"layoutMode": {
+			"type": "string",
+			"default": "flex"
+		},
+		"flexDirection": {
+			"type": "string",
+			"default": "column"
+		},
+		"flexDirectionTablet": {
+			"type": "string",
+			"default": ""
+		},
+		"flexDirectionMobile": {
+			"type": "string",
+			"default": ""
+		},
+		"flexWrap": {
+			"type": "string",
+			"default": "nowrap"
+		},
+		"flexWrapTablet": {
+			"type": "string",
+			"default": ""
+		},
+		"flexWrapMobile": {
+			"type": "string",
+			"default": ""
+		},
+		"flexJustify": {
+			"type": "string",
+			"default": "flex-start"
+		},
+		"flexJustifyTablet": {
+			"type": "string",
+			"default": ""
+		},
+		"flexJustifyMobile": {
+			"type": "string",
+			"default": ""
+		},
+		"flexAlign": {
+			"type": "string",
+			"default": "stretch"
+		},
+		"flexAlignTablet": {
+			"type": "string",
+			"default": ""
+		},
+		"flexAlignMobile": {
+			"type": "string",
+			"default": ""
+		},
+		"childrenWidthMode": {
+			"type": "string",
+			"default": "equal"
+		},
+		"childrenWidthModeTablet": {
+			"type": "string",
+			"default": ""
+		},
+		"childrenWidthModeMobile": {
+			"type": "string",
+			"default": ""
+		},
+		"tbkktAnimationOverlayOpenType": {
+			"type": "string",
+			"default": ""
+		},
+		"tbkktAnimationOverlayOpenDirection": {
+			"type": "string",
+			"default": "normal"
+		},
+		"tbkktAnimationOverlayOpenDuration": {
+			"type": "number",
+			"default": 400
+		},
+		"tbkktAnimationOverlayOpenDelay": {
+			"type": "number",
+			"default": 0
+		},
+		"tbkktAnimationOverlayOpenEasing": {
+			"type": "string",
+			"default": "ease"
+		},
+		"tbkktAnimationOverlayOpenDistance": {
+			"type": "number",
+			"default": 200
+		},
+		"tbkktAnimationOverlayOpenDistanceUnit": {
+			"type": "string",
+			"default": "px"
+		},
+		"tbkktAnimationOverlayOpenFlipReverse": {
+			"type": "boolean",
+			"default": false
+		},
+		"tbkktAnimationOverlayCloseType": {
+			"type": "string",
+			"default": ""
+		},
+		"tbkktAnimationOverlayCloseDirection": {
+			"type": "string",
+			"default": "normal"
+		},
+		"tbkktAnimationOverlayCloseDuration": {
+			"type": "number",
+			"default": 400
+		},
+		"tbkktAnimationOverlayCloseDelay": {
+			"type": "number",
+			"default": 0
+		},
+		"tbkktAnimationOverlayCloseEasing": {
+			"type": "string",
+			"default": "ease"
+		},
+		"tbkktAnimationOverlayCloseDistance": {
+			"type": "number",
+			"default": 200
+		},
+		"tbkktAnimationOverlayCloseDistanceUnit": {
+			"type": "string",
+			"default": "px"
+		},
+		"tbkktAnimationOverlayCloseFlipReverse": {
+			"type": "boolean",
+			"default": false
+		},
+		"accessibilityRole": {
+			"type": "string",
+			"default": ""
+		},
+		"accessibilityNameSource": {
+			"type": "string",
+			"default": "auto"
+		},
+		"accessibilityLabel": {
+			"type": "string",
+			"default": ""
+		},
+		"accessibilityAriaModal": {
+			"type": "boolean",
+			"default": false
+		},
+		"accessibilityLabelledBy": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"customClassName": true,
+		"inserter": false,
+		"reusable": false,
+		"dimensions": {
+			"minHeight": false
+		},
+		"color": {
+			"text": true,
+			"background": true,
+			"gradients": true,
+			"link": true,
+			"__experimentalDefaultControls": {
+				"background": true,
+				"text": true,
+				"link": true
+			}
+		},
+		"typography": {
+			"fontSize": true,
+			"lineHeight": true,
+			"textAlign": true,
+			"__experimentalFontFamily": true,
+			"__experimentalTextDecoration": true,
+			"__experimentalFontStyle": true,
+			"__experimentalFontWeight": true,
+			"__experimentalLetterSpacing": true,
+			"__experimentalTextTransform": true,
+			"__experimentalWritingMode": true,
+			"__experimentalDefaultControls": {
+				"fontSize": true
+			}
+		},
+		"spacing": {
+			"blockGap": false,
+			"margin": true,
+			"padding": true,
+			"__experimentalDefaultControls": {
+				"margin": false,
+				"padding": false
+			}
+		},
+		"shadow": true,
+		"__experimentalBorder": {
+			"color": true,
+			"radius": true,
+			"style": true,
+			"width": true
+		}
+	},
+	"ancestor": [ "tbkkt/overlay-shell" ],
+	"usesContext": [ "postId" ],
+	"editorScript": "tbkkt-overlay-panel-editor",
+	"render": "file:./render.php"
+}

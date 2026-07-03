@@ -1,0 +1,100 @@
+{
+	"apiVersion": 3,
+	"name": "tbkkt/overlay-toggle",
+	"title": "Overlay toggle",
+	"description": "Button trigger to open or close a floating overlay by target post.",
+	"category": "tms-blocks",
+	"icon": "menu",
+	"keywords": [ "overlay", "toggle", "trigger", "button", "open", "close" ],
+	"version": "1.0.0",
+	"textdomain": "tms-block-kit",
+	"attributes": {
+		"iconSlug": {
+			"type": "string",
+			"default": "menu-2"
+		},
+		"iconSourceType": {
+			"type": "string",
+			"default": "icon"
+		},
+		"imageId": {
+			"type": "number",
+			"default": 0
+		},
+		"isDecorative": {
+			"type": "boolean",
+			"default": true
+		},
+		"iconLabel": {
+			"type": "string",
+			"default": ""
+		},
+		"size": {
+			"type": "string",
+			"default": "48px"
+		},
+		"sizeTablet": {
+			"type": "string",
+			"default": ""
+		},
+		"sizeMobile": {
+			"type": "string",
+			"default": ""
+		},
+		"rotationDeg": {
+			"type": "number",
+			"default": 0
+		},
+		"hoverColor": {
+			"type": "string",
+			"default": ""
+		},
+		"hoverBackground": {
+			"type": "string",
+			"default": ""
+		},
+		"tbkktAnimationOverlayTogglePostId": {
+			"type": "number",
+			"default": 0
+		},
+		"tbkktAnimationOverlayToggleMode": {
+			"type": "string",
+			"default": "open"
+		},
+		"tbkktOverlayTogglePresetRole": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"customClassName": true,
+		"color": {
+			"text": true,
+			"background": true,
+			"gradients": true,
+			"__experimentalDefaultControls": {
+				"background": true,
+				"text": true
+			}
+		},
+		"spacing": {
+			"margin": true,
+			"padding": true,
+			"__experimentalDefaultControls": {
+				"margin": false,
+				"padding": false
+			}
+		},
+		"__experimentalBorder": {
+			"color": true,
+			"radius": true,
+			"style": true,
+			"width": true
+		},
+		"shadow": true
+	},
+	"editorScript": "tbkkt-overlay-toggle-editor",
+	"render": "file:./render.php"
+}

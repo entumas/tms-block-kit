@@ -1,0 +1,46 @@
+// --------------------------------------------------
+//	Site: Native extensions: Responsive font size
+// --------------------------------------------------
+
+
+@at-root #{tms-resolve-selector( $file-context, $selector--editor--content )} {
+	@each $preset in $wp-preset--font {
+		$slug: unquote( $preset );
+		--tbkkt--preset--font-size--#{$slug}--mobile: var(--wp--preset--font-size--#{$slug});
+		--tbkkt--preset--font-size--#{$slug}--tablet: var(--wp--preset--font-size--#{$slug});
+	}
+}
+
+
+body {
+
+
+	// Tablet only ========================================
+
+	@media #{$mq-tablet-and-down} {
+		.tbkkt-has-custom-font-size-tablet[style*="--tbkkt--font-size--tablet:"] {
+			font-size: var(--tbkkt--font-size--tablet, inherit) !important;
+		}
+		@each $preset in $wp-preset--font {
+			$slug: unquote( $preset );
+			.tbkkt-has-#{$slug}-font-size-tablet[style*="--tbkkt--preset--font-size--#{$slug}--tablet:"] {
+				font-size: var(--tbkkt--preset--font-size--#{$slug}--tablet) !important;
+			}
+		}
+	}
+
+
+	// Mobile only ========================================
+
+	@media #{$mq-mobile-only} {
+		.tbkkt-has-custom-font-size-mobile[style*="--tbkkt--font-size--mobile:"] {
+			font-size: var(--tbkkt--font-size--mobile, inherit) !important;
+		}
+		@each $preset in $wp-preset--font {
+			$slug: unquote( $preset );
+			.tbkkt-has-#{$slug}-font-size-mobile[style*="--tbkkt--preset--font-size--#{$slug}--mobile:"] {
+				font-size: var(--tbkkt--preset--font-size--#{$slug}--mobile) !important;
+			}
+		}
+	}
+}

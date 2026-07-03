@@ -1,0 +1,200 @@
+// --------------------------------------------------
+//	Admin: Settings page: Components
+// --------------------------------------------------
+
+
+// Card ========================================
+
+.tbkkt-settings-card {
+	margin-top: 0;
+
+
+	&.is-filterable {
+		transition:
+			opacity .3s ease,
+			transform .3s ease;
+		opacity: 1;
+		transform: translateY(0);
+
+		&.is-enter-prep {
+			opacity: 0;
+			transform: translateY(-4px);
+		}
+
+		&.is-leaving {
+			opacity: 0;
+			transform: translateY(6px);
+			pointer-events: none;
+		}
+
+		&.is-gone {
+			display: none !important;
+		}
+	}
+
+
+	&-head {
+		display: flex;
+		align-items: flex-start;
+		justify-content: space-between;
+		gap: 12px;
+		margin: 1em 0;
+
+
+		.title {
+			flex: 1;
+			margin-block: 0;
+			padding-right: 4px;
+			min-width: 0;
+		}
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.tbkkt-settings-card.is-filterable {
+		transition: none !important;
+	}
+}
+
+
+// Switch ========================================
+
+.tbkkt-settings-switch {
+
+
+	&-row {
+		display: flex;
+		align-items: center;
+		gap: 10px;
+		margin: 0 0 8px;
+	}
+
+
+	&-wrap {
+		flex-shrink: 0;
+		position: relative;
+		width: 32px;
+		height: 18px;
+	}
+
+
+	&-input {
+		position: absolute;
+		z-index: 2;
+		inset: 0;
+		margin: 0 !important;
+		width: 100% !important;
+		height: 100% !important;
+		border: none !important;
+		border-radius: initial !important;
+		color: initial !important;
+		background-color: transparent !important;
+		opacity: 0;
+		cursor: pointer;
+
+		&:checked {
+			& + .tbkkt-settings-switch {
+				background-color: tms-color-var('accent');
+			}
+			& + .tbkkt-settings-switch::after {
+				transform: translateX(14px);
+			}
+		}
+
+		&:focus {
+			& + .tbkkt-settings-switch {
+				outline: 2px solid transparent;
+				box-shadow: 0 0 0 2px tms-color-var('white'), 0 0 0 4px tms-color-var('accent');
+			}
+			&:not(:focus-visible) + .tbkkt-settings-switch {
+				box-shadow: none;
+			}
+		}
+	}
+
+
+	& {
+		box-sizing: border-box;
+		display: block;
+		position: relative;
+		width: 32px;
+		height: 18px;
+		border-radius: 9px;
+		background-color: tms-color-var('disabled');
+		transition: background-color 0.15s ease;
+		pointer-events: none;
+
+		&::after {
+			content: "";
+			position: absolute;
+			top: 3px;
+			left: 3px;
+			width: 12px;
+			height: 12px;
+			border-radius: 50%;
+			background-color: tms-color-var('white');
+			box-shadow: 0 1px 2px tms-color-hex8('black', .12);
+			transition: transform 0.15s ease;
+		}
+	}
+
+
+	&-row-label {
+		margin: 0;
+		font-size: 14px;
+		color: tms-color-var('gray-700');
+		cursor: pointer;
+	}
+}
+
+
+// Inline field ========================================
+
+.tbkkt-inline-field {
+	box-sizing: border-box;
+	margin-block: 1em;
+	max-width: 100%;
+
+
+	& + & {
+		margin-left: .35em;
+	}
+
+
+	&-subtitle {
+		font-size: 13px;
+		white-space: nowrap;
+		color: tms-color-var('gray-700');
+	}
+}
+
+
+label.tbkkt-inline-field {
+    min-width: 10em;
+    vertical-align: baseline;
+}
+
+
+// Muted ========================================
+
+.is-muted {
+	opacity: .5;
+	pointer-events: none;
+}
+
+
+// Submit ========================================
+
+.submit {
+
+	.spinner {
+		float: none;
+		margin: 0 0 0 12px;
+		vertical-align: text-top;
+		visibility: hidden;
+
+		&.is-active {
+			visibility: visible;
+		}
+	}
+}

@@ -1,0 +1,25 @@
+// --------------------------------------------------
+//	Admin-settings.css
+// --------------------------------------------------
+
+
+// Init ========================================
+
+@import "tools/functions";
+@import "settings/colors";
+@import "settings/constants";
+@import "settings/variables";
+@import "settings/media-queries";
+@import "settings/bg-icons";
+@import "tools/mixins";
+
+
+// Variables CSS ========================================
+
+@import 'admin/variables-css';
+
+
+// Settings Page ========================================
+
+@import 'admin/settings-page/layout';
+@import 'admin/settings-page/components';

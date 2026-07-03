@@ -1,0 +1,38 @@
+// --------------------------------------------------
+//	Block: Icon: Editor.css
+// --------------------------------------------------
+
+$file-context: 'admin';
+
+
+// Init ========================================
+
+@import "../../scss/tools/functions";
+@import "../../scss/settings/colors";
+@import "../../scss/settings/constants";
+@import "../../scss/settings/variables";
+@import "../../scss/settings/media-queries";
+// @import "../../scss/settings/bg-icons";
+@import "../../scss/tools/mixins";
+
+
+// Editor ========================================
+
+@import '../../scss/admin/controls/picker-modal';
+
+@at-root #{$selector--editor--components} {
+
+	// Controls
+	@import '../../scss/admin/controls/media';
+
+	// Panels
+	@import '../../scss/admin/panels/icon';
+}
+
+
+// Canvas ========================================
+
+@at-root #{$selector--editor--content} {
+	@import '../../scss/blocks/icon';
+}
+@import '../../scss/admin/blocks/icon';

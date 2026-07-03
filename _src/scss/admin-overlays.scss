@@ -1,0 +1,63 @@
+// --------------------------------------------------
+//	Admin-overlays.css
+// --------------------------------------------------
+
+
+// Init ========================================
+
+@import "tools/functions";
+@import "settings/colors";
+@import "settings/constants";
+@import "settings/variables";
+@import "settings/media-queries";
+@import "settings/bg-icons";
+@import "tools/mixins";
+
+
+// Variables CSS ========================================
+
+@import 'admin/variables-css';
+
+
+// List ========================================
+
+.post-type-tms-overlay {
+
+
+	.tbkkt-overlay-list-copyable {
+		display: flex;
+		align-items: center;
+		gap: 10px;
+
+
+
+		&-button {
+			flex: 0 0 auto;
+			padding: 0 !important;
+			width: 28px;
+			min-width: 28px;
+			height: 28px;
+			border: 0 !important;
+			color: tms-color-var( 'foreground' ) !important;
+			background: transparent !important;
+			cursor: pointer;
+
+			&:hover:not( :disabled ),
+			&:focus-visible:not( :disabled ) {
+				color: tms-color-var( 'accent' ) !important;
+			}
+
+
+			svg {
+				display: block;
+				width: 24px;
+				height: 24px;
+				fill: currentColor;
+
+				path {
+					fill: currentColor !important;
+				}
+			}
+		}
+	}
+}

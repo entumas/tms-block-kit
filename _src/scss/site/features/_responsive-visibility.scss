@@ -1,0 +1,25 @@
+// --------------------------------------------------
+//	Site: Features: Responsive visibility
+// --------------------------------------------------
+
+
+.tbkkt-responsive-visibility {
+
+	&.is-hidden-desktop {
+		@media #{$mq-desktop-only} {
+			display: none !important;
+		}
+	}
+
+	&.is-hidden-tablet {
+		@media #{$mq-tablet-only} {
+			display: none !important;
+		}
+	}
+
+	&.is-hidden-mobile {
+		@media #{$mq-mobile-only} {
+			display: none !important;
+		}
+	}
+}

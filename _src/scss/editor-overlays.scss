@@ -1,0 +1,91 @@
+// --------------------------------------------------
+//	Editor-overlays.css
+// --------------------------------------------------
+
+$file-context: 'admin';
+
+
+// Style ========================================
+
+@import "tools/functions";
+@import "settings/colors";
+@import "settings/constants";
+@import "settings/variables";
+@import "settings/media-queries";
+@import "settings/bg-icons";
+@import "tools/mixins";
+
+
+// Utilities ========================================
+
+@import 'site/utilities/background';
+
+
+// Features  ========================================
+
+@import 'site/features/position';
+
+
+// Components ========================================
+
+@import 'site/components/panels/background';
+@import 'site/components/panels/container';
+@import 'site/components/panels/layout';
+
+
+// Blocks ========================================
+
+@import 'blocks/overlay-panel';
+@import 'blocks/overlay-shell';
+@import 'blocks/overlay-toggle';
+
+
+// Editor ========================================
+
+
+
+
+// Partials ========================================
+
+@import 'admin/controls/picker-modal';
+@import 'admin/controls/visual-option-dropdown';
+
+
+@at-root #{$selector--editor--components} {
+
+	// UI
+	@import 'admin/ui/button-group';
+	@import 'admin/ui/inspector-icon-markers';
+	@import 'admin/ui/inspector-item-typography';
+	@import 'admin/ui/panel-ui';
+
+	// Controls
+	@import 'admin/controls/axes-link-toggle';
+	@import 'admin/controls/copyable-code';
+	@import 'admin/controls/color';
+	@import 'admin/controls/media';
+	@import 'admin/controls/range-number-unit';
+	@import 'admin/controls/reset-control-link';
+	@import 'admin/controls/reset-control-minus';
+
+	// Items
+	@import 'admin/items/block-gap';
+
+	// Panels
+	@import 'admin/panels/animation';
+	@import 'admin/panels/background';
+	@import 'admin/panels/position';
+	@import 'admin/panels/responsive-spacing';
+}
+
+
+// Blocks
+@at-root #{$selector--editor--content} {
+	@import 'blocks/overlay-panel';
+	@import 'blocks/overlay-shell';
+	@import 'blocks/overlay-toggle';
+}
+
+// Canvas
+@import 'admin/blocks/overlay-shell';
+@import 'admin/blocks/overlay-panel';

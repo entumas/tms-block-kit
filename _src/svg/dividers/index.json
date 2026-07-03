@@ -1,0 +1,70 @@
+{
+	"version": 1,
+	"presets": [
+		{
+			"slug": "tilt",
+			"label": "Tilt",
+			"file": "tilt.svg"
+		},
+		{
+			"slug": "tilt-opacity",
+			"label": "Tilt Opacity",
+			"file": "tilt-opacity.svg"
+		},
+		{
+			"slug": "triangle",
+			"label": "Triangle",
+			"file": "triangle.svg"
+		},
+		{
+			"slug": "triangle-opacity",
+			"label": "Triangle Opacity",
+			"file": "triangle-opacity.svg"
+		},
+		{
+			"slug": "triangle-asymmetrical",
+			"label": "Triangle Asymmetrical",
+			"file": "triangle-asymmetrical.svg"
+		},
+		{
+			"slug": "triangles",
+			"label": "Triangles",
+			"file": "triangles.svg"
+		},
+		{
+			"slug": "triangle-curved",
+			"label": "Triangle Curved",
+			"file": "triangle-curved.svg"
+		},
+		{
+			"slug": "curve",
+			"label": "Curve",
+			"file": "curve.svg"
+		},
+		{
+			"slug": "curve-asymmetrical",
+			"label": "Curve Asymmetrical",
+			"file": "curve-asymmetrical.svg"
+		},
+		{
+			"slug": "curve-reverse",
+			"label": "Curve Reverse",
+			"file": "curve-reverse.svg"
+		},
+		{
+			"slug": "curve-asymmetrical-reverse",
+			"label": "Curve Asymmetrical Reverse",
+			"file": "curve-asymmetrical-reverse.svg"
+		},
+		{
+			"slug": "curves",
+			"label": "Curves",
+			"file": "curves.svg"
+		},
+		{
+			"slug": "curves-opacity",
+			"label": "Curves Opacity",
+			"file": "curves-opacity.svg"
+		}
+	]
+}

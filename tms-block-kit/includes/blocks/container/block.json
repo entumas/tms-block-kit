@@ -1,0 +1,374 @@
+{
+	"apiVersion": 3,
+	"name": "tbkkt/container",
+	"title": "Container",
+	"description": "A flexible layout wrapper with inner blocks, background layers, and optional shape dividers.",
+	"category": "tms-blocks",
+	"icon": "layout",
+	"keywords": [ "container", "layout", "flex", "group", "wrapper" ],
+	"version": "1.0.0",
+	"textdomain": "tms-block-kit",
+	"attributes": {
+		"tagName": {
+			"type": "string",
+			"default": "div"
+		},
+		"blockWidthMode": {
+			"type": "string",
+			"default": "none"
+		},
+		"blockWidthModeTablet": {
+			"type": "string",
+			"default": ""
+		},
+		"blockWidthModeMobile": {
+			"type": "string",
+			"default": ""
+		},
+		"blockCustomMaxWidth": {
+			"type": "string",
+			"default": ""
+		},
+		"blockCustomMaxWidthTablet": {
+			"type": "string",
+			"default": ""
+		},
+		"blockCustomMaxWidthMobile": {
+			"type": "string",
+			"default": ""
+		},
+		"contentWidthMode": {
+			"type": "string",
+			"default": "none"
+		},
+		"contentWidthModeTablet": {
+			"type": "string",
+			"default": ""
+		},
+		"contentWidthModeMobile": {
+			"type": "string",
+			"default": ""
+		},
+		"contentCustomMaxWidth": {
+			"type": "string",
+			"default": "1200px"
+		},
+		"contentCustomMaxWidthTablet": {
+			"type": "string",
+			"default": ""
+		},
+		"contentCustomMaxWidthMobile": {
+			"type": "string",
+			"default": ""
+		},
+		"minHeight": {
+			"type": "string",
+			"default": ""
+		},
+		"minHeightTablet": {
+			"type": "string",
+			"default": ""
+		},
+		"minHeightMobile": {
+			"type": "string",
+			"default": ""
+		},
+		"blockGap": {
+			"type": "string",
+			"default": ""
+		},
+		"blockGapTablet": {
+			"type": "string",
+			"default": ""
+		},
+		"blockGapMobile": {
+			"type": "string",
+			"default": ""
+		},
+		"blockGapRow": {
+			"type": "string",
+			"default": ""
+		},
+		"blockGapRowTablet": {
+			"type": "string",
+			"default": ""
+		},
+		"blockGapRowMobile": {
+			"type": "string",
+			"default": ""
+		},
+		"blockGapColumn": {
+			"type": "string",
+			"default": ""
+		},
+		"blockGapColumnTablet": {
+			"type": "string",
+			"default": ""
+		},
+		"blockGapColumnMobile": {
+			"type": "string",
+			"default": ""
+		},
+		"layoutMode": {
+			"type": "string",
+			"default": "flex"
+		},
+		"flexDirection": {
+			"type": "string",
+			"default": "column"
+		},
+		"flexDirectionTablet": {
+			"type": "string",
+			"default": ""
+		},
+		"flexDirectionMobile": {
+			"type": "string",
+			"default": ""
+		},
+		"flexWrap": {
+			"type": "string",
+			"default": "nowrap"
+		},
+		"flexWrapTablet": {
+			"type": "string",
+			"default": ""
+		},
+		"flexWrapMobile": {
+			"type": "string",
+			"default": ""
+		},
+		"flexJustify": {
+			"type": "string",
+			"default": "flex-start"
+		},
+		"flexJustifyTablet": {
+			"type": "string",
+			"default": ""
+		},
+		"flexJustifyMobile": {
+			"type": "string",
+			"default": ""
+		},
+		"flexAlign": {
+			"type": "string",
+			"default": "stretch"
+		},
+		"flexAlignTablet": {
+			"type": "string",
+			"default": ""
+		},
+		"flexAlignMobile": {
+			"type": "string",
+			"default": ""
+		},
+		"childrenWidthMode": {
+			"type": "string",
+			"default": "equal"
+		},
+		"childrenWidthModeTablet": {
+			"type": "string",
+			"default": ""
+		},
+		"childrenWidthModeMobile": {
+			"type": "string",
+			"default": ""
+		},
+		"backgroundType": {
+			"type": "string",
+			"default": "none"
+		},
+		"backgroundImageId": {
+			"type": "number"
+		},
+		"backgroundImageUrl": {
+			"type": "string",
+			"default": ""
+		},
+		"backgroundVideoId": {
+			"type": "number"
+		},
+		"backgroundVideoUrl": {
+			"type": "string",
+			"default": ""
+		},
+		"backgroundVideoPosterId": {
+			"type": "number"
+		},
+		"backgroundVideoPosterUrl": {
+			"type": "string",
+			"default": ""
+		},
+		"backgroundOverlayColorSlug": {
+			"type": "string",
+			"default": ""
+		},
+		"backgroundOverlayOpacity": {
+			"type": "number"
+		},
+		"backgroundImageObjectFit": {
+			"type": "string",
+			"default": ""
+		},
+		"backgroundImageObjectPosition": {
+			"type": "string",
+			"default": ""
+		},
+		"backgroundImageLayer": {
+			"type": "boolean",
+			"default": false
+		},
+		"backgroundImageLayerRepeat": {
+			"type": "string",
+			"default": ""
+		},
+		"backgroundImageLayerPosition": {
+			"type": "string",
+			"default": ""
+		},
+		"backgroundImageLayerSize": {
+			"type": "string",
+			"default": ""
+		},
+		"backgroundImageLayerSizeCustom": {
+			"type": "string",
+			"default": ""
+		},
+		"dividerTopType": {
+			"type": "string",
+			"default": "none"
+		},
+		"dividerBottomType": {
+			"type": "string",
+			"default": "none"
+		},
+		"dividerTopCustomSvg": {
+			"type": "string",
+			"default": ""
+		},
+		"dividerTopCustomSvgId": {
+			"type": "number"
+		},
+		"dividerTopCustomSvgUrl": {
+			"type": "string",
+			"default": ""
+		},
+		"dividerBottomCustomSvg": {
+			"type": "string",
+			"default": ""
+		},
+		"dividerBottomCustomSvgId": {
+			"type": "number"
+		},
+		"dividerBottomCustomSvgUrl": {
+			"type": "string",
+			"default": ""
+		},
+		"dividerTopColorSlug": {
+			"type": "string",
+			"default": ""
+		},
+		"dividerBottomColorSlug": {
+			"type": "string",
+			"default": ""
+		},
+		"dividerTopHeight": {
+			"type": "number"
+		},
+		"dividerBottomHeight": {
+			"type": "number"
+		},
+		"dividerTopWidth": {
+			"type": "number"
+		},
+		"dividerBottomWidth": {
+			"type": "number"
+		},
+		"dividerTopWidthUnit": {
+			"type": "string",
+			"default": "%"
+		},
+		"dividerBottomWidthUnit": {
+			"type": "string",
+			"default": "%"
+		},
+		"dividerTopHeightUnit": {
+			"type": "string",
+			"default": "px"
+		},
+		"dividerBottomHeightUnit": {
+			"type": "string",
+			"default": "px"
+		},
+		"dividerTopFlip": {
+			"type": "boolean",
+			"default": false
+		},
+		"dividerBottomFlip": {
+			"type": "boolean",
+			"default": false
+		},
+		"dividerTopInvert": {
+			"type": "boolean",
+			"default": false
+		},
+		"dividerBottomInvert": {
+			"type": "boolean",
+			"default": false
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"customClassName": true,
+		"dimensions": {
+			"minHeight": false
+		},
+		"color": {
+			"text": true,
+			"background": true,
+			"gradients": true,
+			"link": true,
+			"__experimentalDefaultControls": {
+				"background": true,
+				"text": true,
+				"link": true
+			}
+		},
+		"typography": {
+			"fontSize": true,
+			"lineHeight": true,
+			"textAlign": true,
+			"__experimentalFontFamily": true,
+			"__experimentalTextDecoration": true,
+			"__experimentalFontStyle": true,
+			"__experimentalFontWeight": true,
+			"__experimentalLetterSpacing": true,
+			"__experimentalTextTransform": true,
+			"__experimentalWritingMode": true,
+			"__experimentalDefaultControls": {
+				"fontSize": true
+			}
+		},
+		"spacing": {
+			"blockGap": false,
+			"margin": true,
+			"padding": true,
+			"__experimentalDefaultControls": {
+				"margin": false,
+				"padding": false
+			}
+		},
+		"shadow": true,
+		"__experimentalBorder": {
+			"color": true,
+			"radius": true,
+			"style": true,
+			"width": true
+		}
+	},
+	"editorScript": "tbkkt-container-editor",
+	"editorStyle": "tbkkt-container-editor",
+	"style": "tbkkt-container-style",
+	"viewScript": "file:./view.js",
+	"render": "file:./render.php"
+}

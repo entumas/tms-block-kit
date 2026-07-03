@@ -1,0 +1,31 @@
+// --------------------------------------------------
+//	Site: Components: Panels: Appearance
+// --------------------------------------------------
+
+
+.tbkkt-has-size {
+
+	&[style*="--tbkkt--appearance--size:"] {
+		font-size: var(--tbkkt--appearance--size) !important;
+	}
+
+	// Tablet
+	@media #{$mq-tablet-and-down} {
+		&.tbkkt-has-size-tablet[style*="--tbkkt--appearance--size--tablet:"] {
+			font-size: var(--tbkkt--appearance--size--tablet) !important;
+		}
+	}
+
+	// Mobile
+	@media #{$mq-mobile-only} {
+		&.tbkkt-has-size-mobile[style*="--tbkkt--appearance--size--mobile:"] {
+			font-size: var(--tbkkt--appearance--size--mobile) !important;
+		}
+	}
+}
+
+
+.tbkkt-has-transform[style*="--tbkkt--appearance--transform:"] {
+	transform: var(--tbkkt--appearance--transform);
+	transform-origin: center;
+}

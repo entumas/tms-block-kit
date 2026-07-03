@@ -1,0 +1,48 @@
+// --------------------------------------------------
+//	Editor.css
+// --------------------------------------------------
+
+$file-context: 'admin';
+
+
+// Init ========================================
+
+@import "tools/functions";
+@import "settings/colors";
+@import "settings/constants";
+@import "settings/variables";
+@import "settings/media-queries";
+@import "settings/bg-icons";
+@import "tools/mixins";
+
+
+// Variables CSS ========================================
+
+@import 'admin/variables-css';
+
+
+// Inspector ========================================
+
+@import 'admin/controls/picker-modal';
+@import 'admin/controls/visual-option-dropdown';
+
+@at-root #{$selector--editor--components} {
+
+	// UI
+	@import 'admin/ui/button-group';
+	@import 'admin/ui/inspector-icon-markers';
+	@import 'admin/ui/inspector-item-typography';
+	@import 'admin/ui/panel-ui';
+
+	// Controls
+	@import 'admin/controls/axes-link-toggle';
+	@import 'admin/controls/copyable-code';
+	@import 'admin/controls/color';
+	@import 'admin/controls/media';
+	@import 'admin/controls/range-number-unit';
+	@import 'admin/controls/reset-control-link';
+	@import 'admin/controls/reset-control-minus';
+
+	// Items
+	@import 'admin/items/block-gap';
+}

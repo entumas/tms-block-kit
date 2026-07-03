@@ -1,0 +1,128 @@
+// --------------------------------------------------
+//	Admin: Blocks: Container
+// --------------------------------------------------
+
+
+// Canvas ========================================
+
+// Min height in canvas (prevents collapse to 0)
+.editor-styles-wrapper,
+.block-editor-block-list__layout {
+
+	.wp-block-tbkkt-container.tbkkt-container {
+		min-height: 1px;
+	}
+}
+
+
+// Base block ========================================
+
+// Block min height; inner centered by content width
+.wp-block-tbkkt-container {
+	min-height: 40px !important;
+
+	.tbkkt-container-inner {
+		margin-inline: auto !important;
+	}
+}
+
+
+// Empty containers ========================================
+
+.wp-block-tbkkt-container .tbkkt-container-inner {
+
+	// Unselected empty (:empty)
+	&:empty {
+		min-height: 40px;
+		border: 1px dashed;
+	}
+
+	// Full-width appender
+	.block-list-appender {
+		width: 100%;
+	}
+
+	// Hide appender text placeholder
+	.block-editor-default-block-appender > .block-editor-default-block-appender__content {
+		display: none;
+	}
+
+	// Selected empty: + button with dashed border
+	.block-list-appender:first-child {
+
+		.block-editor-inserter {
+			box-sizing: border-box;
+			display: flex;
+			justify-content: center;
+			align-items: center;
+			padding: 6px 12px;
+			width: 100%;
+			height: 40px;
+			border: 1px dashed;
+
+			> .block-editor-inserter__toggle {
+				color: tms-color-var( 'foreground' );
+				background: transparent;
+			}
+		}
+	}
+
+	// Appender with prompt: inserter fills area
+	> .block-list-appender.wp-block {
+		.block-editor-default-block-appender.has-visible-prompt {
+			height: 100%;
+		}
+
+		.components-dropdown.block-editor-inserter {
+			position: relative;
+			margin-top: 0;
+			min-height: stretch;
+		}
+	}
+}
+
+// No margin on trailing appender
+.wp-block-tbkkt-container .tbkkt-container-inner > .block-list-appender {
+	margin: 0;
+}
+
+// Inserter in nested containers
+.wp-block-tbkkt-container .wp-block-tbkkt-container {
+
+	.block-editor-inserter {
+		margin-top: -12px;
+		min-height: 48px;
+	}
+}
+
+
+// Flex layout: nested children ========================================
+
+// Flex child: no margin-inline auto (vertical layout)
+.tbkkt-container.block-editor-block-list__block {
+	margin-inline: 0 !important;
+
+	// Unselected empty: 100% parent width
+	&:has(> .tbkkt-container-inner:empty) {
+		width: 100%;
+	}
+}
+
+// Column + Equal: flex on .wp-block-tbkkt-container child (legacy selector)
+.wp-block-tbkkt-container .tbkkt-container-inner.tbkkt-layout-children-equal {
+	&.tbkkt-flex-direction-column,
+	&.tbkkt-flex-direction-column-reverse {
+		& > .wp-block-tbkkt-container {
+			flex: auto !important;
+		}
+	}
+}
+
+// Row + Auto: flex 1 1 0 on children (no desktop rule in _layout.scss)
+.tbkkt-container-inner.tbkkt-flex-direction-row,
+.tbkkt-container-inner.tbkkt-flex-direction-row-reverse {
+	&.tbkkt-layout-children-auto > .tbkkt-container.block-editor-block-list__block {
+		flex: 1 1 0 !important;
+		min-width: 0;
+	}
+}

@@ -1,0 +1,75 @@
+// --------------------------------------------------
+//	Site: Components: Items: Block gap
+// --------------------------------------------------
+
+
+// Gap ========================================
+
+.tbkkt-has-block-gap {
+
+	&[style*="--tbkkt--block-gap--gap:"] {
+		gap: var(--tbkkt--block-gap--gap) !important;
+	}
+
+	// Tablet
+	&-tablet[style*="--tbkkt--block-gap--gap--tablet:"] {
+		@media #{$mq-tablet-and-down} {
+			gap: var(--tbkkt--block-gap--gap--tablet) !important;
+		}
+	}
+
+	// Mobile
+	&-mobile[style*="--tbkkt--block-gap--gap--mobile:"] {
+		@media #{$mq-mobile-only} {
+			gap: var(--tbkkt--block-gap--gap--mobile) !important;
+		}
+	}
+}
+
+
+// Row gap ========================================
+
+.tbkkt-has-block-row-gap {
+
+	&[style*="--tbkkt--block-gap--row-gap:"] {
+		row-gap: var(--tbkkt--block-gap--row-gap) !important;
+	}
+
+	// Tablet
+	&-tablet[style*="--tbkkt--block-gap--row-gap--tablet:"] {
+		@media #{$mq-tablet-and-down} {
+			row-gap: var(--tbkkt--block-gap--row-gap--tablet) !important;
+		}
+	}
+
+	// Mobile
+	&-mobile[style*="--tbkkt--block-gap--row-gap--mobile:"] {
+		@media #{$mq-mobile-only} {
+			row-gap: var(--tbkkt--block-gap--row-gap--mobile) !important;
+		}
+	}
+}
+
+
+// Column gap ========================================
+
+.tbkkt-has-block-column-gap {
+
+	&[style*="--tbkkt--block-gap--column-gap:"] {
+		column-gap: var(--tbkkt--block-gap--column-gap) !important;
+	}
+
+	// Tablet
+	&-tablet[style*="--tbkkt--block-gap--column-gap--tablet:"] {
+		@media #{$mq-tablet-and-down} {
+			column-gap: var(--tbkkt--block-gap--column-gap--tablet) !important;
+		}
+	}
+
+	// Mobile
+	&-mobile[style*="--tbkkt--block-gap--column-gap--mobile:"] {
+		@media #{$mq-mobile-only} {
+			column-gap: var(--tbkkt--block-gap--column-gap--mobile) !important;
+		}
+	}
+}

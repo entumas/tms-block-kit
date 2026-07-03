@@ -1,0 +1,28 @@
+// --------------------------------------------------
+//	Admin: UI: Inspector icon markers
+// --------------------------------------------------
+
+
+.tbkkt-inspector-icon {
+
+
+	&-marker {
+		flex: 0 0 1em;
+		display: block;
+		width: 1em;
+		height: 1em;
+		font-size: 24px;
+		background-position: center;
+		background-size: 1em !important;
+	}
+
+
+	&-spacing {
+		&-top { @include bg-icon( $icon--spacing-top--color-foreground ); }
+		&-right { @include bg-icon( $icon--spacing-right--color-foreground ); }
+		&-bottom { @include bg-icon( $icon--spacing-bottom--color-foreground ); }
+		&-left { @include bg-icon( $icon--spacing-left--color-foreground ); }
+		&-vertical { @include bg-icon( $icon--spacing-vertical--color-foreground ); }
+		&-horizontal { @include bg-icon( $icon--spacing-horizontal--color-foreground ); }
+	}
+}
