@@ -146,3 +146,26 @@
 		}
 	}
 }
+
+
+// Nested containers ========================================
+
+.tbkkt-container-inner > .wp-block-tbkkt-container {
+
+	&.tbkkt-container-width-none,
+	&.tbkkt-container-width-wide,
+	&.tbkkt-container-width-custom,
+	&.tbkkt-container-width-none-tablet,
+	&.tbkkt-container-width-wide-tablet,
+	&.tbkkt-container-width-none-mobile,
+	&.tbkkt-container-width-wide-mobile {
+		margin-inline: unset !important;
+	}
+
+	&.tbkkt-container-width-full,
+	&.tbkkt-container-width-full-tablet,
+	&.tbkkt-container-width-full-mobile {
+		margin-left: unset !important;
+		margin-right: unset !important;
+	}
+}

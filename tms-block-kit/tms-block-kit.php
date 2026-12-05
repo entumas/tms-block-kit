@@ -3,7 +3,7 @@
  * Plugin Name:       TMS Block Kit
  * Plugin URI:        https://github.com/entumas/tms-block-kit
  * Description:       Extends native Gutenberg blocks and provides custom layout and UI blocks.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Author:            Tumàs Muntané
  * Author URI:        https://tumasmuntane.com/
  * Text Domain:       tms-block-kit
@@ -33,7 +33,7 @@ define( 'TBKKT_GENERATED_CSS_UPLOADS_DIRNAME', 'tms-block-kit' );
 
 if ( ! function_exists( 'get_plugin_data' ) ) require_once ABSPATH . 'wp-admin/includes/plugin.php';
 $tbkkt_plugin_header = get_plugin_data( TBKKT_PLUGIN_FILE, false, false );
-define( 'TBKKT_PLUGIN_VERSION', $tbkkt_plugin_header['Version'] ?? '1.0.0' );
+define( 'TBKKT_PLUGIN_VERSION', $tbkkt_plugin_header['Version'] ?? '1.0.1' );
 
 
 /**

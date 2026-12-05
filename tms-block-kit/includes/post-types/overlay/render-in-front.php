@@ -88,7 +88,7 @@ function tbkkt_overlay_render_single( int $overlay_id ): void {
 /**
  * Pass overlay post ID into block context while rendering footer markup
  */
-function tbkkt_overlay_filter_render_block_context( array $context, array $parsed_block, WP_Block $parent_block = null ): array {
+function tbkkt_overlay_filter_render_block_context( array $context, array $parsed_block, ?WP_Block $parent_block = null ): array {
 	$overlay_id = tbkkt_overlay_get_rendering_post_id();
 	if ( $overlay_id <= 0 ) return $context;
 

@@ -27,7 +27,7 @@ add_action( 'admin_menu', function (): void {
 		TBKKT_SETTINGS_PAGE_SLUG,
 		'tbkkt_settings_render_admin_page'
 	);
-} );
+}, 16 );
 
 
 add_filter( 'plugin_action_links_' . TBKKT_PLUGIN_BASENAME, function ( array $links ): array {

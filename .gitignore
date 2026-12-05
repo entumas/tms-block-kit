@@ -1,0 +1,10 @@
+.backups/
+.demos/
+.notes/
+
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+.vscode/
+.idea/

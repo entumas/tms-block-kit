@@ -4,7 +4,7 @@ Tags: gutenberg, blocks, responsive, layout, animation
 Requires at least: 6.0
 Tested up to: 7.0
 Requires PHP: 8.0
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -133,6 +133,12 @@ No. TMS Block Kit has no external dependencies.
 
 
 ## Changelog
+
+= 1.0.1 =
+* FIX: Declare the overlay block context parent block as explicitly nullable for PHP 8.4
+* FIX: Reset horizontal margins on containers nested inside another container
+* FIX: Make shape divider SVGs fill the divider height
+* FIX: Register the settings page after other Settings submenu items
 
 = 1.0.0 =
 * NEW: Responsive font size for supported core blocks
